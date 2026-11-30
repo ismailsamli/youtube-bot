@@ -1300,17 +1300,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261128-0833_pasifik-isininca-turkiye-neden-kavruluyor#short2",
-    "title": "Okyanus Isınınca Barajlarımız Neden Kuruyor?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "ukL2O6mIOYk",
-    "publish_at": "2026-11-29T21:00:00+03:00",
-    "comment": "Yaşadığınız şehirde baraj doluluk oranlarını takip ediyor musunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/VP0L8NDHINw",
-    "long_video": "VP0L8NDHINw",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261127-0832_hic-var-olmayan-kripto-para-4-milyar-dolari-nasil#short1",
     "title": "4 Milyar Dolarlı Kayıplara Karışan Kripto Kraliçesi Nerede?",
     "type": "short",
@@ -1346,38 +1335,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261129-0846_ucaktan-atlayip-yok-olan-adam-d-b-cooper-i-bilim-c#short1",
-    "title": "3000 Metreden Boşluğa Atlayan Adam: D.B. Cooper Sırrı",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "RTF60mNw43c",
-    "publish_at": "2026-11-30T12:00:00+03:00",
-    "comment": "Sizce D.B. Cooper bu atlayıştan sağ kurtulabildi mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/nh-bdu-KXp0",
-    "long_video": "nh-bdu-KXp0",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
-    "folder": "20261129-0846_ucaktan-atlayip-yok-olan-adam-d-b-cooper-i-bilim-c#short2",
-    "title": "Bilim D.B. Cooper Gizemini Çözüyor: Kravattaki İpucu",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "k7gtcMbjLNI",
-    "publish_at": "2026-11-30T21:00:00+03:00",
-    "comment": "D.B. Cooper bir havacılık mühendisi olabilir mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/nh-bdu-KXp0",
-    "long_video": "nh-bdu-KXp0",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
-    "folder": "20261129-0846_ucaktan-atlayip-yok-olan-adam-d-b-cooper-i-bilim-c",
-    "title": "Uçaktan Atlayıp Yok Olan Adam: D.B. Cooper'ı BİLİM Çözüyor",
-    "status": "yüklendi",
-    "video_id": "nh-bdu-KXp0",
-    "publish_at": "2026-11-29T19:00:00+03:00",
-    "comment": "Sizce D.B. Cooper o dondurucu fırtınada paraşütle atladıktan sonra hayatta kalmayı başardı mı, yoksa ormanda can mı verdi? 👇",
-    "playlist": "Çözülemeyen Gizemler",
-    "playlist_done": true
-  },
-  {
     "folder": "20261128-0833_pasifik-isininca-turkiye-neden-kavruluyor#short1",
     "title": "Pasifik'te Başlayan 30 Milyon Kişilik Felaket",
     "type": "short",
@@ -1388,5 +1345,84 @@
     "long_video": "VP0L8NDHINw",
     "hedef": "yaklaşık 50 sn",
     "comment_done": true
+  },
+  {
+    "folder": "20261128-0833_pasifik-isininca-turkiye-neden-kavruluyor#short2",
+    "title": "Okyanus Isınınca Barajlarımız Neden Kuruyor?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "ukL2O6mIOYk",
+    "publish_at": "2026-11-29T21:00:00+03:00",
+    "comment": "Yaşadığınız şehirde baraj doluluk oranlarını takip ediyor musunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/VP0L8NDHINw",
+    "long_video": "VP0L8NDHINw",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261129-0846_ucaktan-atlayip-yok-olan-adam-d-b-cooper-i-bilim-c#short1",
+    "title": "3000 Metreden Boşluğa Atlayan Adam: D.B. Cooper Sırrı",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "RTF60mNw43c",
+    "publish_at": "2026-11-30T12:00:00+03:00",
+    "comment": "Sizce D.B. Cooper bu atlayıştan sağ kurtulabildi mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/nh-bdu-KXp0",
+    "long_video": "nh-bdu-KXp0",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261129-0846_ucaktan-atlayip-yok-olan-adam-d-b-cooper-i-bilim-c#short2",
+    "title": "Bilim D.B. Cooper Gizemini Çözüyor: Kravattaki İpucu",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "k7gtcMbjLNI",
+    "publish_at": "2026-11-30T21:00:00+03:00",
+    "comment": "D.B. Cooper bir havacılık mühendisi olabilir mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/nh-bdu-KXp0",
+    "long_video": "nh-bdu-KXp0",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261129-0846_ucaktan-atlayip-yok-olan-adam-d-b-cooper-i-bilim-c",
+    "title": "Uçaktan Atlayıp Yok Olan Adam: D.B. Cooper'ı BİLİM Çözüyor",
+    "status": "yüklendi",
+    "video_id": "nh-bdu-KXp0",
+    "publish_at": "2026-11-29T19:00:00+03:00",
+    "comment": "Sizce D.B. Cooper o dondurucu fırtınada paraşütle atladıktan sonra hayatta kalmayı başardı mı, yoksa ormanda can mı verdi? 👇",
+    "playlist": "Çözülemeyen Gizemler",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20261130-2134_insan-turu-yokken-yapilan-476-000-yillik-ahsap-yap#short1",
+    "title": "İnsanlık Yokken Yapılan 476 Bin Yıllık Dev Ahşap Yapı",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "B0ShFM_XxqU",
+    "publish_at": "2026-12-02T12:00:00+03:00",
+    "comment": "Sizce tarihte henüz keşfetmediğimiz daha eski ahşap yapılar var mıdır?\n\nHikâyenin tamamı burada 👉 https://youtu.be/5QfULqhimjk",
+    "long_video": "5QfULqhimjk",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261130-2134_insan-turu-yokken-yapilan-476-000-yillik-ahsap-yap#short2",
+    "title": "Göbeklitepe'den 40 Kat Eski Keşif: Ezber Bozan Ahşap Yapı",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "urNUjGDwo9U",
+    "publish_at": "2026-12-02T21:00:00+03:00",
+    "comment": "İnsanlık tarihinin sanılandan çok daha eski olması sizce neyi değiştirir?\n\nHikâyenin tamamı burada 👉 https://youtu.be/5QfULqhimjk",
+    "long_video": "5QfULqhimjk",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261130-2134_insan-turu-yokken-yapilan-476-000-yillik-ahsap-yap",
+    "title": "İnsan Türü Yokken Yapılan 476.000 Yıllık AHŞAP Yapı",
+    "status": "yüklendi",
+    "video_id": "5QfULqhimjk",
+    "publish_at": "2026-12-01T19:00:00+03:00",
+    "comment": "Sizce insanlık tarihini değiştiren en büyük adım taş aletler miydi yoksa ahşap birleştirmeyi akıl etmek mi? Yorumlarda tartışalım! 👇",
+    "playlist": "Tarihin Karanlık Sırları",
+    "playlist_done": true
   }
 ]
