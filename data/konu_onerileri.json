@@ -1,16 +1,137 @@
 {
-  "guncelleme": "2026-11-23",
+  "guncelleme": "2026-11-30",
   "oneriler": [
     {
-      "konu": "Sivrisineklerin insan derisini ısırma mekanizması, mikroskobik iğne anatomisi ve anestezi salgılama biyolojisi.",
-      "aci": "Türkiye'de özellikle yaz aylarında yaşanan sivrisinek kâbusu ve Aedes türünün yayılması üzerinden bu mikroskobik biyomühendisliği anlatmak.",
-      "kaynak_baslik": "The Mosquito Like You've Never Seen It – 3D Animation",
-      "neden": "Gündelik ve sinir bozucu bir durumun şaşırtıcı mikroskobik bilimi yüksek merak uyandırır.",
-      "izlenme": null,
-      "kat": null,
-      "kaynak": null,
-      "kullanildi": true,
-      "tarih": "2026-11-23"
+      "konu": "Okyanus tabanına düşen büyük leşlerin yarattığı gizemli ekosistem ve abisal devleşme olgusu.",
+      "aci": "Akdeniz ve Karadeniz'in derinliklerindeki organik çürüme dinamikleriyle açık okyanuslardaki 4.000 metrelik leş ziyafetinin biyolojik farkları incelenir.",
+      "kaynak_baslik": "Scientists Sunk a Cow To Find This Rare Deep-Sea Predator",
+      "neden": "Karanlık okyanus diplerindeki canavarımsı canlılar ve doğanın sıradışı döngüleri meraklı izleyicinin ilgisini daima yüksek tutar.",
+      "izlenme": 4103471,
+      "kat": 16.4,
+      "kaynak": "N6UPb63cTwU",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "Dünya'nın jeolojik kaydındaki kayıp 1 milyar yılı ifade eden 'Büyük Uyumsuzluk' (Great Unconformity) gizemi.",
+      "aci": "Kapadokya ve Toroslar'daki katmanlaşma üzerinden izah edilerek yer kabuğunun devasa bir zaman dilimini nasıl adeta sildiği jeolojik kanıtlarla ele alınır.",
+      "kaynak_baslik": "What Was Here Before the Grand Canyon?",
+      "neden": "Gezegenimizin geçmişinde koca bir jeolojik çağın 'kayıp' olması derin jeoloji ve tarih meraklılarını doğrudan yakalar.",
+      "izlenme": 620086,
+      "kat": 11.5,
+      "kaynak": "EjzcltNIiHk",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "Homo sapiens ortaya çıkmadan yüz binlerce yıl önce yapılmış ahşap yapıların keşfi ve insanlık öncesi marangozluk.",
+      "aci": "Anadolu'daki en eski insan yerleşimlerinden yüz binlerce yıl öncesine gidilerek erken hominid türlerinin alet kullanma zekası tartışılır.",
+      "kaynak_baslik": "Someone Was Building Before Our Species Existed",
+      "neden": "Evrim ve erken uygarlık hipotezlerini altüst eden arkeolojik keşifler bilgi kanallarında olağanüstü yüksek izlenme alır.",
+      "izlenme": 985883,
+      "kat": 3.8,
+      "kaynak": "KmmyBiTild4",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "Vatikan'ın altındaki antik pagan mezarlığı (Vatikan Nekropolü) ve gizlenen arkeolojik katmanlar.",
+      "aci": "İstanbul'un altındaki Roma-Bizans dehlizleri ve hipojeleriyle karşılaştırılarak bir imparatorluğun kutsal şehrin altına nasıl gömüldüğü anlatılır.",
+      "kaynak_baslik": "THE HIDDEN TEMPLE BENEATH VATICAN CITY",
+      "neden": "Tarih, gizli geçitler ve yasak arkeolojik alanlar Türk izleyicisinin en çok rağbet ettiği konulardandır.",
+      "izlenme": 1560561,
+      "kat": 3.0,
+      "kaynak": "FrB4KpeoiB8",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "Tibet Platosu'nda yaşamın genetik sırrı: İnsan bedeninin aşırı irtifa ve oksijensizliğe sıra dışı biyolojik uyumu.",
+      "aci": "Deniz seviyesinde yaşayan ortalama bir insanın veya Ağrı Dağı'na tırmanan bir Türk dağcının vücudundaki kriz ile Tibetlilerin EPAS1 genetik mirası kıyaslanır.",
+      "kaynak_baslik": "لماذا يُعتبر التبت أغرب مكان على وجه الأرض؟",
+      "neden": "İnsan biyolojisinin sınırları ve antik melezleşmelerin (Denisova insanı) günümüze etkisi somut bilimsel kanıtlarla merak uyandırır.",
+      "izlenme": 108753,
+      "kat": 6.1,
+      "kaynak": "ZLet3UCb51U",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "8.000 metre üzerindeki 'Ölüm Bölgesi'nde insan beyninin ve fizyolojisinin saatler içinde iflas etme süreci.",
+      "aci": "K2 ve Everest'e çıkan Türk dağcıların anlattığı halüsinasyonlar ve karar mekanizmasının çöküşü üzerinden oksijensizliğin nörolojik haritası çıkarılır.",
+      "kaynak_baslik": "The Broad Peak Disaster: What Really Happened to Nirmal Purja",
+      "neden": "Aşırı uçlarda hayatta kalma mücadelesi ve vücudun sınır deneyimleri yüksek gerilimli bir anlatı sunar.",
+      "izlenme": 776636,
+      "kat": 5.0,
+      "kaynak": "HSryGcE6AtE",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "Onlarca yıl sonra aniden bulunan kayıp insanların arkasındaki nöropsikolojik durum: Dissosiyatif Füg.",
+      "aci": "Türkiye'de Müge Anlı gibi programlarda sıkça karşılaşılan esrarengiz kayıpların arka planındaki hafıza silinmesi ve yeni kimlik inşa etme biyolojisi açıklanır.",
+      "kaynak_baslik": "I Was Missing for 33 Years",
+      "neden": "Bir insanın tüm geçmişini unutup sıfırdan başka bir hayat kurabilmesi hem gizemli hem de derin bir nörolojik fenomendir.",
+      "izlenme": 5325828,
+      "kat": 17.9,
+      "kaynak": "vqFX1u_exDc",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "Ahit Sandığı ve kayıp kutsal emanetlerin peşindeki gerçek arkeolojik araştırmalar ve coğrafi rotalar.",
+      "aci": "Orta Doğu ve Doğu Anadolu havzasındaki arkeolojik kazıların ışığında efsane ile tarihi belgenin ayrıştığı noktalar netleştirilir.",
+      "kaynak_baslik": "UNSOLVED Bible Mysteries Explained",
+      "neden": "Kutsal metinlerde geçen mekan ve nesnelerin arkeolojik olarak aranması geniş kitlelerin dikkatini çeker.",
+      "izlenme": 1839619,
+      "kat": 7.0,
+      "kaynak": "wpUFB3UMNgw",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "1776 Bavyera'sında kurulan gerçek İlluminati örgütünün ortaya çıkış amacı, dağılışı ve efsaneye dönüşme süreci.",
+      "aci": "Osmanlı'daki gizli cemiyetler ve Jön Türk hareketlerinin örgütlenme modelleriyle kıyaslanarak Aydınlanma Çağı'ndaki orijinal metinler incelenir.",
+      "kaynak_baslik": "क्या ILLUMINATI वापस आ गया?😳 Illuminati का असली सच | Akshat Gupta | The Fact-Tree #illuminati",
+      "neden": "Komplo teorilerinin ardındaki somut tarihsel gerçekleri ve felsefi kökeni öğrenmek izleyicide güçlü bir aydınlanma hissi yaratır.",
+      "izlenme": 2153218,
+      "kat": 16.4,
+      "kaynak": "wR2hmAa61HQ",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "Ticari uçakların radar ekranlarından dakikalar içinde tamamen silinmesinin arkasındaki teknik ve atmosferik nedenler.",
+      "aci": "Okyanus üzerindeki radar kör noktaları ve uçuş kayıt cihazlarının çalışma prensipleri modern havacılık güvenliği çerçevesinde irdelenir.",
+      "kaynak_baslik": "The Mysterious Flight That Disappeared in Just 3 Minutes",
+      "neden": "Son teknoloji uçakların bir anda yok olabilmesi havacılık ve mühendislik meraklıları için karşı konulmaz bir bilmecedir.",
+      "izlenme": 652955,
+      "kat": 7.3,
+      "kaynak": "jPOMBNWxVng",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "Mikro mimikler ve yüz kaslarının istemsiz hareketleri: İnsan yüzünün ele verdiği bastırılmış duygular.",
+      "aci": "Günlük Türk sosyal ilişkilerindeki beden dili alışkanlıkları ile Paul Ekman'ın evrensel yüz ifadeleri teorisi bilimsel açıdan test edilir.",
+      "kaynak_baslik": "How to Read People Like a Pro (Psychology Explend)",
+      "neden": "İnsan ilişkilerini ve yalan-doğru ayrımını bilimsel metotla anlamaya çalışmak popüler psikolojide en çok izlenen temalardandır.",
+      "izlenme": 151237,
+      "kat": 3.3,
+      "kaynak": "4SWDPqWKFxc",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
+    },
+    {
+      "konu": "Zihinsel dayanıklılık (Psikolojik Sağlamlık / Resilience): Aşırı baskı altında beynin çökmesini engelleyen nöral mekanizma.",
+      "aci": "Toplumsal travmalar ve kriz anlarında Türk insanının gösterdiği kolektif dayanıklılık, beynin amigdala-prefrontal korteks dengesi üzerinden açıklanır.",
+      "kaynak_baslik": "Psychology of Resilience: Build a Mind So Strong It Scares People",
+      "neden": "Kişisel gelişim klişelerine girmeden, stres altındaki beynin bilimsel çalışma prensibini öğrenmek izleyiciye doğrudan değer katar.",
+      "izlenme": 1817131,
+      "kat": 9.0,
+      "kaynak": "TRd1kuUGazE",
+      "kullanildi": false,
+      "tarih": "2026-11-30"
     },
     {
       "konu": "Okyanus tabanındaki zifiri karanlık ekosistem, dev leşçil canlılar ve derin deniz beslenme zinciri.",
@@ -24,39 +145,6 @@
       "tarih": "2026-11-23"
     },
     {
-      "konu": "Buzul gölü patlamaları (GLOF) ve dağlık bölgelerdeki ani buzul çökmelerinin jeolojik mekanizması.",
-      "aci": "Doğu Karadeniz ve Toroslar'daki çekilen buzul kalıntıları ile küresel ısınmanın dağlık bölgelerimizdeki potansiyel etkilerine bağ kurmak.",
-      "kaynak_baslik": "Nepal's 2026 Disaster Explained: The Glacier That Wiped Out a Valley",
-      "neden": "Doğal afetlerin arkasındaki fiziksel ve jeolojik süreçler yüksek farkındalık ve izlenme getirir.",
-      "izlenme": null,
-      "kat": null,
-      "kaynak": null,
-      "kullanildi": true,
-      "tarih": "2026-11-23"
-    },
-    {
-      "konu": "Beynin rüya görürken geçtiği nörolojik evreler, REM uykusu fizyolojisi ve lüsid rüya bilimi.",
-      "aci": "Türk kültüründeki rüya tabiri merakını bilimsel nöro-görüntüleme verileri ve beyin dalgası araştırmalarıyla açıklamak.",
-      "kaynak_baslik": "EVERY LEVEL OF DREAMING",
-      "neden": "Uyku ve rüya mekanizması her yaştan izleyici için zamansız ve popüler bir zihin konusudur.",
-      "izlenme": 3439112,
-      "kat": 15.4,
-      "kaynak": "Fue130RyEfo",
-      "kullanildi": true,
-      "tarih": "2026-11-23"
-    },
-    {
-      "konu": "Tarihteki devasa kuraklık ve kıtlıklara yol açan Süper El Niño okyanus akıntı döngüleri ve iklim tarihi.",
-      "aci": "El Niño salınımlarının Türkiye'deki aşırı sıcaklar, kuraklık ve Akdeniz iklim kuşağı üzerindeki doğrudan etkilerini incelemek.",
-      "kaynak_baslik": "A SUPER El Niño Triggered History’s DEADLIEST Disaster. THIS One Might Be Worse.",
-      "neden": "Küresel iklim olayları ve tarihteki büyük felaketler geniş kitlelerin dikkatini çeker.",
-      "izlenme": 2360405,
-      "kat": 4.9,
-      "kaynak": "69o-8Mtd3Kc",
-      "kullanildi": true,
-      "tarih": "2026-11-23"
-    },
-    {
       "konu": "8000 metre üzeri 'ölüm bölgesinde' insan bedeninin oksijensizliğe verdiği biyolojik tepkiler ve beyin ödemi riski.",
       "aci": "Ağrı Dağı veya Everest'e tırmanan Türk dağcıların tecrübeleri ve yüksek irtifadaki ekstrem biyolojik sınırlarla örneklendirmek.",
       "kaynak_baslik": "The Broad Peak Disaster: What Really Happened to Nirmal Purja",
@@ -65,17 +153,6 @@
       "kat": 5.0,
       "kaynak": "HSryGcE6AtE",
       "kullanildi": false,
-      "tarih": "2026-11-23"
-    },
-    {
-      "konu": "1971'de uçaktan paraşütle atlayarak kaybolan D.B. Cooper vakasının adli tıp ve modern teknolojiyle incelenmesi.",
-      "aci": "Havacılık tarihinin tek çözülemeyen soygun eylemini günümüz DNA ve izotop analizi teknolojileriyle yeniden değerlendirmek.",
-      "kaynak_baslik": "The D.B. Cooper Mystery Finally Solved — After 54 Years",
-      "neden": "Kusursuz firar ve gizemli kaybolma hikayeleri Türk izleyicisinin en çok ilgi gösterdiği içeriklerdendir.",
-      "izlenme": 972524,
-      "kat": 4.6,
-      "kaynak": "wic9CnF7vro",
-      "kullanildi": true,
       "tarih": "2026-11-23"
     },
     {
@@ -253,83 +330,6 @@
       "kaynak": "4SWDPqWKFxc",
       "kullanildi": false,
       "tarih": "2026-11-11"
-    },
-    {
-      "konu": "İnternet Tarihinin En Garip Kayıp Vakası: Gece Yarısı Yayını ve Gizemli Portre",
-      "aci": "Analog televizyon yayıncılığı döneminde ekrana yansıtılan gizemli bir kayıp ilanının dijital dedektifler tarafından yıllar sonra nasıl aydınlatıldığını ve arşivleme kültürünü ele almak.",
-      "kaynak_baslik": "The Joanna Lopez Internet Mystery Has Been Solved",
-      "neden": "Korku sınırına yaklaşan nostaljik gizemler ve internet dedektifliği hikayeleri, özellikle genç izleyici kitlesi için güçlü bir 'tavşan deliği' etkisi yaratır.",
-      "izlenme": 665386,
-      "kat": 11.1,
-      "kaynak": "SkDfd5D2REQ",
-      "kullanildi": false,
-      "tarih": "2026-11-11"
-    },
-    {
-      "konu": "Dünyanın En Issız Noktası: Point Nemo ve Okyanusun Ortasındaki Uzay Mezarlığı",
-      "aci": "En yakın karaya binlerce kilometre uzakta bulunan ve Uluslararası Uzay İstasyonu'ndaki astronotların karadaki insanlardan daha yakın olduğu bu noktanın coğrafi izolasyonunu anlatmak.",
-      "kaynak_baslik": "প্রশান্ত মহাসাগর: পৃথিবীর সবচেয়ে বড় ও रहस्यमय समुद्रের গল্প | Pacific Ocean | Bangla Documentary",
-      "neden": "Uzay mühendisliği ile okyanus coğrafyasının kesiştiği ekstrem yalnızlık konsepti, meraklı izleyicilerin ilgisini anında çeken bir ekstrem bilgi konusudur.",
-      "izlenme": null,
-      "kat": null,
-      "kaynak": null,
-      "kullanildi": false,
-      "tarih": "2026-11-11"
-    },
-    {
-      "konu": "Kozmetiğin Ölümcül Tarihi: Zehirli Güzellik Trendleri",
-      "aci": "Tarih boyunca kadınların ve erkeklerin beyaz bir ten veya parlak gözler uğruna kurşun, arsenik ve radyumla kendilerini nasıl yavaş yavaş zehirledikleri.",
-      "kaynak_baslik": "The Brutal History of Makeup | Beauty's Dark Secrets",
-      "neden": "Gündelik bir alışkanlığın arkasındaki şaşırtıcı ve ürpertici tarihsel gerçekler yüksek izlenme potansiyeline sahiptir.",
-      "izlenme": null,
-      "kat": null,
-      "kaynak": null,
-      "kullanildi": false,
-      "tarih": "2026-11-09"
-    },
-    {
-      "konu": "D.B. Cooper Gizemi: Gökyüzünde Sırra Kadem Basan Tek Korsan",
-      "aci": "Fidye parasını alıp hareket halindeki yolcu uçağından fırtınalı geceye paraşütle atlayan ve yarım asırdır kimliği çözülemeyen adamın anatomisi.",
-      "kaynak_baslik": "The D.B. Cooper Mystery Finally Solved — After 54 Years",
-      "neden": "Havacılık tarihinin tek çözülmemiş korsanlık vakası; kusursuz plan ve gizem unsuru izleyiciyi ekrana kilitler.",
-      "izlenme": 919026,
-      "kat": 4.3,
-      "kaynak": "wic9CnF7vro",
-      "kullanildi": false,
-      "tarih": "2026-11-09"
-    },
-    {
-      "konu": "Zamanın Fiziği ve Görelilik Üzerine Şaşırtıcı Gerçekler",
-      "aci": "Zamanın sabit bir akış değil; hız, kütleçekim ve evrenin dokusuyla bükülen yanılsamalı bir boyut olduğu gerçeği.",
-      "kaynak_baslik": "8 Terrifying Facts About Time",
-      "neden": "Zaman algısı ve astrofizik gibi zihin açıcı konular popüler bilim meraklıları arasında çok hızlı yayılır.",
-      "izlenme": 2326736,
-      "kat": 6.3,
-      "kaynak": "IlVzMF2A8C0",
-      "kullanildi": false,
-      "tarih": "2026-11-09"
-    },
-    {
-      "konu": "Janet Stephens Vakası: Roma Tarihini Değiştiren Kuaför",
-      "aci": "Akademisyenlerin 'peruk' deyip geçtiği 2000 yıllık Roma saç modellerini, evindeki iğne iplikle deneyerek tarihin akışını değiştiren amatör bir kadının zaferi.",
-      "kaynak_baslik": "A hairdresser with no archaeology training solved a Roman mystery | Sam Kean",
-      "neden": "Resmi uzmanları alt eden sıradan insanların zekâ dolu başarı hikâyeleri Türk izleyicisinde büyük sempati ve merak uyandırır.",
-      "izlenme": 1214051,
-      "kat": 3.2,
-      "kaynak": "L7xcpUYJgOQ",
-      "kullanildi": false,
-      "tarih": "2026-11-09"
-    },
-    {
-      "konu": "Evrendeki En Nadir Elementler ve Kozmik Maddeler",
-      "aci": "Dünya'nın tüm kabuğunda sadece birkaç gram bulunan astatin gibi elementlerden evrenin en kıymetli yapı taşlarına uzanan bir arayış.",
-      "kaynak_baslik": "The Rarest Things in the Universe",
-      "neden": "Nadir bulunan nesneler, maddelerin değerleri ve kozmik istisnalar genel bilgi videolarında her dönem popülerdir.",
-      "izlenme": 3846968,
-      "kat": 4.6,
-      "kaynak": "GGmVPLldvXY",
-      "kullanildi": false,
-      "tarih": "2026-11-09"
     }
   ]
 }
