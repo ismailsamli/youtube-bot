@@ -1394,28 +1394,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261130-2134_insan-turu-yokken-yapilan-476-000-yillik-ahsap-yap#short1",
-    "title": "İnsanlık Yokken Yapılan 476 Bin Yıllık Dev Ahşap Yapı",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "B0ShFM_XxqU",
-    "publish_at": "2026-12-02T12:00:00+03:00",
-    "comment": "Sizce tarihte henüz keşfetmediğimiz daha eski ahşap yapılar var mıdır?\n\nHikâyenin tamamı burada 👉 https://youtu.be/5QfULqhimjk",
-    "long_video": "5QfULqhimjk",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
-    "folder": "20261130-2134_insan-turu-yokken-yapilan-476-000-yillik-ahsap-yap#short2",
-    "title": "Göbeklitepe'den 40 Kat Eski Keşif: Ezber Bozan Ahşap Yapı",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "urNUjGDwo9U",
-    "publish_at": "2026-12-02T21:00:00+03:00",
-    "comment": "İnsanlık tarihinin sanılandan çok daha eski olması sizce neyi değiştirir?\n\nHikâyenin tamamı burada 👉 https://youtu.be/5QfULqhimjk",
-    "long_video": "5QfULqhimjk",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261201-0828_vatikan-in-altinda-saklanan-pagan-sehri",
     "title": "Vatikan'ın Altında Saklanan PAGAN Şehri",
     "status": "üretiliyor"
@@ -1454,6 +1432,30 @@
     "hedef": "yaklaşık 50 sn"
   },
   {
+    "folder": "20261130-2134_insan-turu-yokken-yapilan-476-000-yillik-ahsap-yap#short1",
+    "title": "İnsanlık Yokken Yapılan 476 Bin Yıllık Dev Ahşap Yapı",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "B0ShFM_XxqU",
+    "publish_at": "2026-12-02T12:00:00+03:00",
+    "comment": "Sizce tarihte henüz keşfetmediğimiz daha eski ahşap yapılar var mıdır?\n\nHikâyenin tamamı burada 👉 https://youtu.be/5QfULqhimjk",
+    "long_video": "5QfULqhimjk",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261130-2134_insan-turu-yokken-yapilan-476-000-yillik-ahsap-yap#short2",
+    "title": "Göbeklitepe'den 40 Kat Eski Keşif: Ezber Bozan Ahşap Yapı",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "urNUjGDwo9U",
+    "publish_at": "2026-12-02T21:00:00+03:00",
+    "comment": "İnsanlık tarihinin sanılandan çok daha eski olması sizce neyi değiştirir?\n\nHikâyenin tamamı burada 👉 https://youtu.be/5QfULqhimjk",
+    "long_video": "5QfULqhimjk",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
     "folder": "20261202-0627_ahit-sandigi-aslinda-nerede-gercek-arkeolojik-rota",
     "title": "Ahit Sandığı Aslında NEREDE? Gerçek Arkeolojik Rotalar",
     "status": "yüklendi",
@@ -1461,6 +1463,7 @@
     "publish_at": "2026-12-02T19:00:00+03:00",
     "comment": "Sizce Ahit Sandığı Babil istilasında tamamen eritilip yok mu edildi, yoksa yer altı tünellerinde keşfedilmeyi mi bekliyor? 👇",
     "playlist": "Çözülemeyen Gizemler",
-    "playlist_done": true
+    "playlist_done": true,
+    "comment_done": true
   }
 ]
