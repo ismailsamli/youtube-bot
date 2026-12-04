@@ -1410,17 +1410,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261202-0627_ahit-sandigi-aslinda-nerede-gercek-arkeolojik-rota#short2",
-    "title": "Ölü Deniz'de Bulunan 64 Gizli Hazinenin Haritası",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "tyrCG4l4q9g",
-    "publish_at": "2026-12-03T21:00:00+03:00",
-    "comment": "Sizce Bakır Parşömen'deki gizli hazineler bir gün bulunabilir mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/EElGoUYJ8C0",
-    "long_video": "EElGoUYJ8C0",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261130-2134_insan-turu-yokken-yapilan-476-000-yillik-ahsap-yap#short1",
     "title": "İnsanlık Yokken Yapılan 476 Bin Yıllık Dev Ahşap Yapı",
     "type": "short",
@@ -1490,6 +1479,18 @@
     "hedef": "yaklaşık 50 sn"
   },
   {
+    "folder": "20261202-0627_ahit-sandigi-aslinda-nerede-gercek-arkeolojik-rota#short2",
+    "title": "Ölü Deniz'de Bulunan 64 Gizli Hazinenin Haritası",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "tyrCG4l4q9g",
+    "publish_at": "2026-12-03T21:00:00+03:00",
+    "comment": "Sizce Bakır Parşömen'deki gizli hazineler bir gün bulunabilir mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/EElGoUYJ8C0",
+    "long_video": "EElGoUYJ8C0",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
     "folder": "20261203-1140_turkiye-faylarindan-kat-kat-buyuk-dunyayi-yikacak",
     "title": "Türkiye Faylarından Kat Kat Büyük: DÜNYAYI Yıkacak Mega Kırılma",
     "status": "yüklendi",
@@ -1497,6 +1498,7 @@
     "publish_at": "2026-12-03T19:00:00+03:00",
     "comment": "Sizce insanoğlu 9.0 ve üzeri mega bir depreme ve getireceği tsunamile karşı ne kadar hazırlıklı? Yorumlarda buluşalım! 🌊",
     "playlist": "Doğanın Gücü: Afetler ve Canlılar",
-    "playlist_done": true
+    "playlist_done": true,
+    "comment_done": true
   }
 ]
