@@ -1457,17 +1457,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261203-1140_turkiye-faylarindan-kat-kat-buyuk-dunyayi-yikacak#short2",
-    "title": "Dünyanın Dönüşünü Değiştiren Mega Depremler",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "hgv3PoBnzVg",
-    "publish_at": "2026-12-04T21:00:00+03:00",
-    "comment": "Mega depremlerin dünyayı sarsma gücü sizi şaşırttı mı?\n\nHikâyenin tamamı burada 👉 https://youtu.be/iOcW3CkczUU",
-    "long_video": "iOcW3CkczUU",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261202-0627_ahit-sandigi-aslinda-nerede-gercek-arkeolojik-rota#short2",
     "title": "Ölü Deniz'de Bulunan 64 Gizli Hazinenin Haritası",
     "type": "short",
@@ -1509,6 +1498,28 @@
     "video_id": "pM9TqpQcCgo",
     "publish_at": "2026-12-05T19:00:00+03:00",
     "comment": "Çocukken televizyonda görüp sonradan internette ne kadar arasanız da kaydını bulamadığınız bir sahne ya da program var mı? 👇",
-    "playlist": "Çözülemeyen Gizemler"
+    "playlist": "Çözülemeyen Gizemler",
+    "playlist_done": true
+  },
+  {
+    "folder": "20261203-1140_turkiye-faylarindan-kat-kat-buyuk-dunyayi-yikacak#short2",
+    "title": "Dünyanın Dönüşünü Değiştiren Mega Depremler",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "hgv3PoBnzVg",
+    "publish_at": "2026-12-04T21:00:00+03:00",
+    "comment": "Mega depremlerin dünyayı sarsma gücü sizi şaşırttı mı?\n\nHikâyenin tamamı burada 👉 https://youtu.be/iOcW3CkczUU",
+    "long_video": "iOcW3CkczUU",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261205-0830_okyanus-isindi-turkiye-kurudu-el-ni-o-gercegi",
+    "title": "Okyanus Isındı, TÜRKİYE Kurudu: El Niño Gerçeği",
+    "status": "yüklendi",
+    "video_id": "kfRwXVPLLV4",
+    "publish_at": "2026-12-06T19:00:00+03:00",
+    "comment": "Son yıllarda kışların eskisi gibi soğuk geçmediğini veya yazların aniden çekilmez hale geldiğini siz de birebir hissediyor musunuz? Yorumlarda buluşalım. 👇",
+    "playlist": "Doğanın Gücü: Afetler ve Canlılar"
   }
 ]
