@@ -1492,16 +1492,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261204-1714_ekrandan-kaybolan-gizemli-yayinlar-neden-silindi",
-    "title": "Ekrandan Kaybolan Gizemli Yayınlar Neden SİLİNDİ?",
-    "status": "yüklendi",
-    "video_id": "pM9TqpQcCgo",
-    "publish_at": "2026-12-05T19:00:00+03:00",
-    "comment": "Çocukken televizyonda görüp sonradan internette ne kadar arasanız da kaydını bulamadığınız bir sahne ya da program var mı? 👇",
-    "playlist": "Çözülemeyen Gizemler",
-    "playlist_done": true
-  },
-  {
     "folder": "20261203-1140_turkiye-faylarindan-kat-kat-buyuk-dunyayi-yikacak#short2",
     "title": "Dünyanın Dönüşünü Değiştiren Mega Depremler",
     "type": "short",
@@ -1520,6 +1510,50 @@
     "video_id": "kfRwXVPLLV4",
     "publish_at": "2026-12-06T19:00:00+03:00",
     "comment": "Son yıllarda kışların eskisi gibi soğuk geçmediğini veya yazların aniden çekilmez hale geldiğini siz de birebir hissediyor musunuz? Yorumlarda buluşalım. 👇",
-    "playlist": "Doğanın Gücü: Afetler ve Canlılar"
+    "playlist": "Doğanın Gücü: Afetler ve Canlılar",
+    "playlist_done": true
+  },
+  {
+    "folder": "20261204-1714_ekrandan-kaybolan-gizemli-yayinlar-neden-silindi",
+    "title": "Ekrandan Kaybolan Gizemli Yayınlar Neden SİLİNDİ?",
+    "status": "yüklendi",
+    "video_id": "pM9TqpQcCgo",
+    "publish_at": "2026-12-05T19:00:00+03:00",
+    "comment": "Çocukken televizyonda görüp sonradan internette ne kadar arasanız da kaydını bulamadığınız bir sahne ya da program var mı? 👇",
+    "playlist": "Çözülemeyen Gizemler",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20261206-0827_roma-nin-300-yillik-sirrini-bir-amator-nasil-cozdu#short1",
+    "title": "Roma Bu Kusursuz Nesneyi Neden Tarihten Gizledi?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "cOHvQa1Lc_I",
+    "publish_at": "2026-12-08T12:00:00+03:00",
+    "comment": "Sizce Roma ordusu bu nesneyi neden resmi kayıtlara geçirmedi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/Z_QhoaEMaNU",
+    "long_video": "Z_QhoaEMaNU",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261206-0827_roma-nin-300-yillik-sirrini-bir-amator-nasil-cozdu#short2",
+    "title": "300 Yıllık Roma Gizemini Çözen Amatör Zanaatkâr",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "YiVSb3jIsGk",
+    "publish_at": "2026-12-08T21:00:00+03:00",
+    "comment": "Bilim insanlarının çözemediği bu sır sizce pratik bir alet miydi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/Z_QhoaEMaNU",
+    "long_video": "Z_QhoaEMaNU",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261206-0827_roma-nin-300-yillik-sirrini-bir-amator-nasil-cozdu",
+    "title": "Roma’nın 300 Yıllık Sırrını Bir Amatör Nasıl ÇÖZDÜ?",
+    "status": "yüklendi",
+    "video_id": "Z_QhoaEMaNU",
+    "publish_at": "2026-12-07T19:00:00+03:00",
+    "comment": "Sizce bu tuhaf alet pratik bir kışlık giyim aracı mıydı, yoksa Roma ordusunun gizli bir inanç simgesi mi? 👇",
+    "playlist": "Çözülemeyen Gizemler",
+    "playlist_done": true
   }
 ]
