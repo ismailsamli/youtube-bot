@@ -1,6 +1,138 @@
 {
-  "guncelleme": "2026-11-30",
+  "guncelleme": "2026-12-07",
   "oneriler": [
+    {
+      "konu": "Derin deniz ekosistemi ve okyanus tabanına inen organizmaların besin döngüsü biyolojisi.",
+      "aci": "Marmara ve Akdeniz'in derinliklerindeki su altı yaşamıyla kıyaslayarak deniz biyologlarının zifiri karanlıktaki canlıları araştırma yöntemlerini incelemek.",
+      "kaynak_baslik": "Scientists Sunk a Cow To Find This Rare Deep-Sea Predator",
+      "neden": "Sıradışı bilimsel deneyler ve okyanus tabanındaki bilinmeyen canlılar yüksek merak uyandırır.",
+      "izlenme": 4260517,
+      "kat": 16.9,
+      "kaynak": "N6UPb63cTwU",
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Dünyanın milyonlarca yıllık jeolojik geçmişinde dev kanyonların oluşumundan önceki kayıp coğrafya.",
+      "aci": "Kapadokya ve Ihlara Vadisi'nin jeolojik katmanlaşma süreciyle karşılaştırarak gezegen yüzeyinin devasa değişimini anlatmak.",
+      "kaynak_baslik": "What Was Here Before the Grand Canyon?",
+      "neden": "Dünyanın eski hali ve jeolojik tarih videoları görsel açıdan ilgi çekicidir.",
+      "izlenme": 642614,
+      "kat": 11.4,
+      "kaynak": "EjzcltNIiHk",
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Büyük ölçekli altyapı projelerinde zemin mekaniği ve mühendislik planlama hatalarının yol açtığı yıkımlar.",
+      "aci": "Türkiye'deki karmaşık tünel ve otoyol mühendislikleriyle karşılaştırıp zemin analizlerinin hayati önemini açıklamak.",
+      "kaynak_baslik": "Australia's $34 Billion Road Disaster: Why Everything Went Wrong",
+      "neden": "Devasa bütçeli mühendislik hataları ve 'neden başarısız oldu' analizleri merakla izlenir.",
+      "izlenme": null,
+      "kat": null,
+      "kaynak": null,
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Bermuda bölgesindeki doğa olaylarının, metan gazı salınımlarının ve manyetik alanların bilimsel açıklaması.",
+      "aci": "Ege ve Akdeniz'deki denizcilik efsaneleriyle bağ kurarak Bermuda popüler kültür efsanelerini kanıtlanmış fiziksel gerçeklerle ayırmak.",
+      "kaynak_baslik": "Something is Wrong With Bermuda",
+      "neden": "Bermuda gizemi popüler kültürde sürekli merak edilen ama bilimin net yanıtlar verdiği klasik bir konudur.",
+      "izlenme": 511153,
+      "kat": 5.6,
+      "kaynak": "B7LT6Fi6VQo",
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Kıta içi aktif fay hatlarının oluşturduğu mega deprem riskleri ve tektonik plaka içi gerilim bilimi.",
+      "aci": "Kuzey Anadolu Fay Hattı dışındaki durgun görünen plakaların sismik risk yapısıyla karşılaştırma yapmak.",
+      "kaynak_baslik": "The Worst Possible US Disaster Just Got EVEN WORSE?!?",
+      "neden": "Deprem bilimi ve beklenmedik jeolojik tehditler Türk izleyicisinin odağındadır.",
+      "izlenme": 1788574,
+      "kat": 4.6,
+      "kaynak": "4UdV7GKsr6U",
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Uzun yıllar kayıp sayılan ve hafıza/kimlik kaybı yaşayıp geri dönen insanların nörolojik ve psikolojik durumu.",
+      "aci": "Nadir görülen dissosiyatif füg gibi zihinsel durumların adli tıp ve nöroloji boyutunu Türkiye'deki benzer tıbbi vakalarla açıklamak.",
+      "kaynak_baslik": "I Was Missing for 33 Years",
+      "neden": "İnsan beyninin gizemleri ve gerçek kaybolma hikayeleri güçlü bir merak ögesidir.",
+      "izlenme": 5609083,
+      "kat": 18.3,
+      "kaynak": "vqFX1u_exDc",
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Günlük düzenli vücut ağırlığı egzersizlerinin kas-iskelet ve dolaşım sistemi üzerindeki uzun vadeli hücresel etkileri.",
+      "aci": "Türk toplumundaki sedanter (hareketsiz) yaşam istatistikleriyle kıyaslayıp insan bedeninin fiziksel adaptasyon sınırlarını anlatmak.",
+      "kaynak_baslik": "What 20 Push-Ups a Day Does to Your Body",
+      "neden": "Vücut mekanizmasını ve günlük alışkanlıkların biyolojik etkilerini anlatan içerikler geniş kitlelerce izlenir.",
+      "izlenme": 5779625,
+      "kat": 7.6,
+      "kaynak": "V9DpYps0g2w",
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Atlantik Okyanusu akıntı sisteminin (AMOC) küresel iklimi ve deniz seviyelerini nasıl yönettiği.",
+      "aci": "Golfstrom akıntısındaki yavaşlamanın Akdeniz havzası ve Türkiye iklimi üzerindeki doğrudan etkilerini incelemek.",
+      "kaynak_baslik": "আটলান্টিক মহাসাগর: পৃথিবীর সবচেয়ে বিস্ময়কর মহাসাগরের গল্প | Atlantic Ocean | Bangla Documentary",
+      "neden": "Okyanus bilimi ve küresel iklim mekanizmaları etkileyici görsellerle yüksek izlenme alır.",
+      "izlenme": 701292,
+      "kat": 4.6,
+      "kaynak": "06iVVJOE49I",
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Havacılık tarihinde kaza kırım uzmanlarının sabotaj ve teknik arızaları ayırt etmek için kullandığı bilimsel yöntemler.",
+      "aci": "Türk havacılık tarihindeki araştırma raporlama süreçleriyle paralellik kurarak kara kutu ve enkaz analizlerinin adli boyutunu sunmak.",
+      "kaynak_baslik": "Who Wants General Zia-ul-Haq Plane Crash? Pakistan's Biggest Unsolved Mystery Explained",
+      "neden": "Havacılık kazaları ve kaza kırım analizleri gizem ve bilim meraklılarının ilgisini çeker.",
+      "izlenme": null,
+      "kat": null,
+      "kaynak": null,
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Zorlu şartlarda zihinsel adapte olma ve psikolojik dayanıklılık (resilience) süreçlerinin nörobiyolojisi.",
+      "aci": "Günlük stres faktörleri karşısında beynin amigdala ve prefrontal korteks arasındaki denge mekanizmasını açıklamak.",
+      "kaynak_baslik": "Psychology of Resilience: Build a Mind So Strong It Scares People",
+      "neden": "Zihin yapısı ve nörobilim konuları genç yetişkin izleyicilerin ilgisini çeker.",
+      "izlenme": 1901592,
+      "kat": 9.3,
+      "kaynak": "TRd1kuUGazE",
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Derin deniz canlılarının yüksek basınç ve zifiri karanlık ortamdaki ekstrem evrimsel adaptasyonları.",
+      "aci": "Akdeniz'in en derin noktası olan Calypso Çukuru'ndaki yaşam sınırları ile kıyaslama yaparak evrimsel biyolojiyi anlatmak.",
+      "kaynak_baslik": "Creepiest Deep Sea Monsters Explained in 8 Minutes",
+      "neden": "Derin deniz yaratıkları ve ekstrem yaşam alanları merak uyandıran klasik popüler bilim konularındandır.",
+      "izlenme": 1821138,
+      "kat": 3.6,
+      "kaynak": "z6Aw3vlHe2Y",
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
+    {
+      "konu": "Kreatin bileşiğinin insan hücresindeki ATP enerji üretimi ve beyin metabolizması üzerindeki kimyasal rolü.",
+      "aci": "Konuyu spordan bağımsız olarak hücresel enerji santralimiz olan mitokondri mekanizması üzerinden incelemek.",
+      "kaynak_baslik": "What Creatine Actually Does to Your Body",
+      "neden": "Hücresel biyokimya ve insan vücudunun çalışma prensipleri bilinçli izleyici kitlesinin ilgisini çeker.",
+      "izlenme": 775527,
+      "kat": 4.3,
+      "kaynak": "-wdLVxlOA7o",
+      "kullanildi": false,
+      "tarih": "2026-12-07"
+    },
     {
       "konu": "Okyanus tabanına düşen büyük leşlerin yarattığı gizemli ekosistem ve abisal devleşme olgusu.",
       "aci": "Akdeniz ve Karadeniz'in derinliklerindeki organik çürüme dinamikleriyle açık okyanuslardaki 4.000 metrelik leş ziyafetinin biyolojik farkları incelenir.",
@@ -24,28 +156,6 @@
       "tarih": "2026-11-30"
     },
     {
-      "konu": "Homo sapiens ortaya çıkmadan yüz binlerce yıl önce yapılmış ahşap yapıların keşfi ve insanlık öncesi marangozluk.",
-      "aci": "Anadolu'daki en eski insan yerleşimlerinden yüz binlerce yıl öncesine gidilerek erken hominid türlerinin alet kullanma zekası tartışılır.",
-      "kaynak_baslik": "Someone Was Building Before Our Species Existed",
-      "neden": "Evrim ve erken uygarlık hipotezlerini altüst eden arkeolojik keşifler bilgi kanallarında olağanüstü yüksek izlenme alır.",
-      "izlenme": 985883,
-      "kat": 3.8,
-      "kaynak": "KmmyBiTild4",
-      "kullanildi": true,
-      "tarih": "2026-11-30"
-    },
-    {
-      "konu": "Vatikan'ın altındaki antik pagan mezarlığı (Vatikan Nekropolü) ve gizlenen arkeolojik katmanlar.",
-      "aci": "İstanbul'un altındaki Roma-Bizans dehlizleri ve hipojeleriyle karşılaştırılarak bir imparatorluğun kutsal şehrin altına nasıl gömüldüğü anlatılır.",
-      "kaynak_baslik": "THE HIDDEN TEMPLE BENEATH VATICAN CITY",
-      "neden": "Tarih, gizli geçitler ve yasak arkeolojik alanlar Türk izleyicisinin en çok rağbet ettiği konulardandır.",
-      "izlenme": 1560561,
-      "kat": 3.0,
-      "kaynak": "FrB4KpeoiB8",
-      "kullanildi": true,
-      "tarih": "2026-11-30"
-    },
-    {
       "konu": "Tibet Platosu'nda yaşamın genetik sırrı: İnsan bedeninin aşırı irtifa ve oksijensizliğe sıra dışı biyolojik uyumu.",
       "aci": "Deniz seviyesinde yaşayan ortalama bir insanın veya Ağrı Dağı'na tırmanan bir Türk dağcının vücudundaki kriz ile Tibetlilerin EPAS1 genetik mirası kıyaslanır.",
       "kaynak_baslik": "لماذا يُعتبر التبت أغرب مكان على وجه الأرض؟",
@@ -54,17 +164,6 @@
       "kat": 6.1,
       "kaynak": "ZLet3UCb51U",
       "kullanildi": false,
-      "tarih": "2026-11-30"
-    },
-    {
-      "konu": "8.000 metre üzerindeki 'Ölüm Bölgesi'nde insan beyninin ve fizyolojisinin saatler içinde iflas etme süreci.",
-      "aci": "K2 ve Everest'e çıkan Türk dağcıların anlattığı halüsinasyonlar ve karar mekanizmasının çöküşü üzerinden oksijensizliğin nörolojik haritası çıkarılır.",
-      "kaynak_baslik": "The Broad Peak Disaster: What Really Happened to Nirmal Purja",
-      "neden": "Aşırı uçlarda hayatta kalma mücadelesi ve vücudun sınır deneyimleri yüksek gerilimli bir anlatı sunar.",
-      "izlenme": 776636,
-      "kat": 5.0,
-      "kaynak": "HSryGcE6AtE",
-      "kullanildi": true,
       "tarih": "2026-11-30"
     },
     {
@@ -79,28 +178,6 @@
       "tarih": "2026-11-30"
     },
     {
-      "konu": "Ahit Sandığı ve kayıp kutsal emanetlerin peşindeki gerçek arkeolojik araştırmalar ve coğrafi rotalar.",
-      "aci": "Orta Doğu ve Doğu Anadolu havzasındaki arkeolojik kazıların ışığında efsane ile tarihi belgenin ayrıştığı noktalar netleştirilir.",
-      "kaynak_baslik": "UNSOLVED Bible Mysteries Explained",
-      "neden": "Kutsal metinlerde geçen mekan ve nesnelerin arkeolojik olarak aranması geniş kitlelerin dikkatini çeker.",
-      "izlenme": 1839619,
-      "kat": 7.0,
-      "kaynak": "wpUFB3UMNgw",
-      "kullanildi": true,
-      "tarih": "2026-11-30"
-    },
-    {
-      "konu": "1776 Bavyera'sında kurulan gerçek İlluminati örgütünün ortaya çıkış amacı, dağılışı ve efsaneye dönüşme süreci.",
-      "aci": "Osmanlı'daki gizli cemiyetler ve Jön Türk hareketlerinin örgütlenme modelleriyle kıyaslanarak Aydınlanma Çağı'ndaki orijinal metinler incelenir.",
-      "kaynak_baslik": "क्या ILLUMINATI वापस आ गया?😳 Illuminati का असली सच | Akshat Gupta | The Fact-Tree #illuminati",
-      "neden": "Komplo teorilerinin ardındaki somut tarihsel gerçekleri ve felsefi kökeni öğrenmek izleyicide güçlü bir aydınlanma hissi yaratır.",
-      "izlenme": 2153218,
-      "kat": 16.4,
-      "kaynak": "wR2hmAa61HQ",
-      "kullanildi": true,
-      "tarih": "2026-11-30"
-    },
-    {
       "konu": "Ticari uçakların radar ekranlarından dakikalar içinde tamamen silinmesinin arkasındaki teknik ve atmosferik nedenler.",
       "aci": "Okyanus üzerindeki radar kör noktaları ve uçuş kayıt cihazlarının çalışma prensipleri modern havacılık güvenliği çerçevesinde irdelenir.",
       "kaynak_baslik": "The Mysterious Flight That Disappeared in Just 3 Minutes",
@@ -109,28 +186,6 @@
       "kat": 7.3,
       "kaynak": "jPOMBNWxVng",
       "kullanildi": false,
-      "tarih": "2026-11-30"
-    },
-    {
-      "konu": "Mikro mimikler ve yüz kaslarının istemsiz hareketleri: İnsan yüzünün ele verdiği bastırılmış duygular.",
-      "aci": "Günlük Türk sosyal ilişkilerindeki beden dili alışkanlıkları ile Paul Ekman'ın evrensel yüz ifadeleri teorisi bilimsel açıdan test edilir.",
-      "kaynak_baslik": "How to Read People Like a Pro (Psychology Explend)",
-      "neden": "İnsan ilişkilerini ve yalan-doğru ayrımını bilimsel metotla anlamaya çalışmak popüler psikolojide en çok izlenen temalardandır.",
-      "izlenme": 151237,
-      "kat": 3.3,
-      "kaynak": "4SWDPqWKFxc",
-      "kullanildi": true,
-      "tarih": "2026-11-30"
-    },
-    {
-      "konu": "Zihinsel dayanıklılık (Psikolojik Sağlamlık / Resilience): Aşırı baskı altında beynin çökmesini engelleyen nöral mekanizma.",
-      "aci": "Toplumsal travmalar ve kriz anlarında Türk insanının gösterdiği kolektif dayanıklılık, beynin amigdala-prefrontal korteks dengesi üzerinden açıklanır.",
-      "kaynak_baslik": "Psychology of Resilience: Build a Mind So Strong It Scares People",
-      "neden": "Kişisel gelişim klişelerine girmeden, stres altındaki beynin bilimsel çalışma prensibini öğrenmek izleyiciye doğrudan değer katar.",
-      "izlenme": 1817131,
-      "kat": 9.0,
-      "kaynak": "TRd1kuUGazE",
-      "kullanildi": true,
       "tarih": "2026-11-30"
     },
     {
@@ -156,17 +211,6 @@
       "tarih": "2026-11-23"
     },
     {
-      "konu": "Kıtaları tehdit edebilecek mega fay hatları, Cascadia dalma-batan zonu ve jeolojik kıyamet senaryoları.",
-      "aci": "Türkiye'nin fay hattı gerçekliği üzerinden küresel ölçekteki mega jeolojik kırılmaların mekanizmasını kıyaslamalı anlatmak.",
-      "kaynak_baslik": "The Worst Possible US Disaster Just Got EVEN WORSE?!?",
-      "neden": "Jeoloji ve gezegensel risk konuları yüksek merak ve etkileşim oluşturur.",
-      "izlenme": 1724253,
-      "kat": 4.5,
-      "kaynak": "4UdV7GKsr6U",
-      "kullanildi": true,
-      "tarih": "2026-11-23"
-    },
-    {
       "konu": "Ağır stres ve kriz anlarında beynin geliştirdiği nörolojik direnç (resilience) ve nöroplastisite süreci.",
       "aci": "Zorlu yaşam koşullarıyla mücadele eden insanların psikolojik dayanıklılık kodlarını nörobilimsel araştırmalarla açıklamak.",
       "kaynak_baslik": "Psychology of Resilience: Build a Mind So Strong It Scares People",
@@ -186,17 +230,6 @@
       "kat": 3.6,
       "kaynak": "z6Aw3vlHe2Y",
       "kullanildi": false,
-      "tarih": "2026-11-23"
-    },
-    {
-      "konu": "Geçmişte televizyon yayınlarında yaşanan gizemli anormallikler, kayıp medya (lost media) ve dijital adli inceleme.",
-      "aci": "TRT'nin eski gece yayını kapanış ekranları ve Türkiye'deki kayıp televizyon arşivleri üzerinden dijital arşiv merakına bağlamak.",
-      "kaynak_baslik": "The Joanna Lopez Internet Mystery Has Been Solved",
-      "neden": "Nostalji ve internet dedektifliği birleştiğinde genç ve orta yaş kitle için sürükleyici bir içerik sunar.",
-      "izlenme": 668458,
-      "kat": 10.8,
-      "kaynak": "SkDfd5D2REQ",
-      "kullanildi": true,
       "tarih": "2026-11-23"
     },
     {
@@ -266,17 +299,6 @@
       "tarih": "2026-11-11"
     },
     {
-      "konu": "Süper El Niño Olayları ve Küresel İklim Anomalilerinin Yıkıcı Mekanizması",
-      "aci": "Pasifik'te başlayan bu devasa sıcaklık salınımının Türkiye ve Akdeniz havzasındaki ani kuraklık, orman yangınları ve sel felaketlerini nasıl doğrudan tetiklediğini haritalarla anlatmak.",
-      "kaynak_baslik": "A SUPER El Niño Triggered History’s DEADLIEST Disaster. THIS One Might Be Worse.",
-      "neden": "Son yıllarda Türkiye'de yaşanan rekor sıcaklık dalgaları ve sıra dışı hava olayları nedeniyle izleyici kendi günlük hayatını etkileyen iklim mekanizmasını merak ediyor.",
-      "izlenme": 2350724,
-      "kat": 5.0,
-      "kaynak": "69o-8Mtd3Kc",
-      "kullanildi": true,
-      "tarih": "2026-11-11"
-    },
-    {
       "konu": "8.000 Metre 'Ölüm Bölgesi'nde İnsan Bedenine ve Zihnine Ne Olur?",
       "aci": "Zirve dağcılığında beynin oksijensiz kaldığı son metrelerde yaşanan hipoksi, halüsinasyonlar ve Türk dağcıların da tecrübe ettiği vücudun kendi kendini tüketme sürecini fizyolojik olarak açıklamak.",
       "kaynak_baslik": "The Broad Peak Disaster: What Really Happened to Nirmal Purja",
@@ -285,17 +307,6 @@
       "kat": 4.9,
       "kaynak": "HSryGcE6AtE",
       "kullanildi": false,
-      "tarih": "2026-11-11"
-    },
-    {
-      "konu": "Amatör Bir Merakın Çözdüğü Antik Gizem: Gizemli Roma Onikiyüzlüsü (Dodekahedron)",
-      "aci": "Anadolu'daki köklü Roma kalıntılarıyla bağlantı kurarak, yüz yılı aşkın süredir hiçbir akademisyenin kullanım amacını kesinleştiremediği metal objelerin sırrına amatör bir araştırmacının nasıl yaklaştığını aktarmak.",
-      "kaynak_baslik": "A hairdresser with no archaeology training solved a Roman mystery | Sam Kean",
-      "neden": "'Sıradan bir insanın büyük bilmeceleri çözmesi' kurgusu, izleyicide merak ve güçlü bir empati hissi uyandırır.",
-      "izlenme": 1221552,
-      "kat": 3.2,
-      "kaynak": "L7xcpUYJgOQ",
-      "kullanildi": true,
       "tarih": "2026-11-11"
     },
     {
@@ -317,17 +328,6 @@
       "izlenme": 1122885,
       "kat": 17.6,
       "kaynak": "fh5OKlOQFFo",
-      "kullanildi": false,
-      "tarih": "2026-11-11"
-    },
-    {
-      "konu": "Mikro Mimikler ve İstemsiz Beden Dili: Duyguların Gizlenemeyen Bilimsel İpuçları",
-      "aci": "Popüler şehir efsanelerinden arındırılmış olarak Paul Ekman'ın yüz kası kodlama sistemi üzerinden, insanların bastırmaya çalıştığı korku ve öfke gibi temel duyguların saniyelik işaretlerini göstermek.",
-      "kaynak_baslik": "How to Read People Like a Pro (Psychology Explend)",
-      "neden": "İnsan ilişkilerini çözme, yalanı ayırt etme ve sosyal psikoloji konuları Türk izleyicisinde her zaman en çok tıklanan kategoriler arasındadır.",
-      "izlenme": 149640,
-      "kat": 3.5,
-      "kaynak": "4SWDPqWKFxc",
       "kullanildi": false,
       "tarih": "2026-11-11"
     }
