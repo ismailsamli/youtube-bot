@@ -1504,16 +1504,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261205-0830_okyanus-isindi-turkiye-kurudu-el-ni-o-gercegi",
-    "title": "Okyanus Isındı, TÜRKİYE Kurudu: El Niño Gerçeği",
-    "status": "yüklendi",
-    "video_id": "kfRwXVPLLV4",
-    "publish_at": "2026-12-06T19:00:00+03:00",
-    "comment": "Son yıllarda kışların eskisi gibi soğuk geçmediğini veya yazların aniden çekilmez hale geldiğini siz de birebir hissediyor musunuz? Yorumlarda buluşalım. 👇",
-    "playlist": "Doğanın Gücü: Afetler ve Canlılar",
-    "playlist_done": true
-  },
-  {
     "folder": "20261204-1714_ekrandan-kaybolan-gizemli-yayinlar-neden-silindi",
     "title": "Ekrandan Kaybolan Gizemli Yayınlar Neden SİLİNDİ?",
     "status": "yüklendi",
@@ -1555,5 +1545,16 @@
     "comment": "Sizce bu tuhaf alet pratik bir kışlık giyim aracı mıydı, yoksa Roma ordusunun gizli bir inanç simgesi mi? 👇",
     "playlist": "Çözülemeyen Gizemler",
     "playlist_done": true
+  },
+  {
+    "folder": "20261205-0830_okyanus-isindi-turkiye-kurudu-el-ni-o-gercegi",
+    "title": "Okyanus Isındı, TÜRKİYE Kurudu: El Niño Gerçeği",
+    "status": "yüklendi",
+    "video_id": "kfRwXVPLLV4",
+    "publish_at": "2026-12-06T19:00:00+03:00",
+    "comment": "Son yıllarda kışların eskisi gibi soğuk geçmediğini veya yazların aniden çekilmez hale geldiğini siz de birebir hissediyor musunuz? Yorumlarda buluşalım. 👇",
+    "playlist": "Doğanın Gücü: Afetler ve Canlılar",
+    "playlist_done": true,
+    "comment_done": true
   }
 ]
