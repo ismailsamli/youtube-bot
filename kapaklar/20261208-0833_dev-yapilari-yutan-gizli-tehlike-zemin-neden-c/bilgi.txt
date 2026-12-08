@@ -1,0 +1,4 @@
+Dev Yapıları Yutan Gizli Tehlike: Zemin Neden ÇÖKER?
+A: ZEMİN ÇÖKTÜ
+B: DEV HATA
+C: BATIYOR
