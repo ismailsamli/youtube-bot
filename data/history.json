@@ -1537,16 +1537,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261208-0833_dev-yapilari-yutan-gizli-tehlike-zemin-neden-coker",
-    "title": "Dev Yapıları Yutan Gizli Tehlike: Zemin Neden ÇÖKER?",
-    "status": "yüklendi",
-    "video_id": "ainhbu1Zh3k",
-    "publish_at": "2026-12-09T19:00:00+03:00",
-    "comment": "Sizce bir yapının güvenli olmasında en kritik faktör nedir: Doğru malzeme mi, yoksa kusursuz zemin analizi mi? Yorumlarda tartışalım! 👇",
-    "playlist": "Doğanın Gücü: Afetler ve Canlılar",
-    "playlist_done": true
-  },
-  {
     "folder": "20261206-0827_roma-nin-300-yillik-sirrini-bir-amator-nasil-cozdu#short1",
     "title": "Roma Bu Kusursuz Nesneyi Neden Tarihten Gizledi?",
     "type": "short",
@@ -1585,5 +1575,48 @@
     "folder": "20261209-0835_bermuda-seytan-ucgeni-aslinda-neden-tehlikeli",
     "title": "Bermuda Şeytan Üçgeni ASLINDA Neden Tehlikeli?",
     "status": "üretiliyor"
+  },
+  {
+    "folder": "20261208-0833_dev-yapilari-yutan-gizli-tehlike-zemin-neden-coker",
+    "title": "Dev Yapıları Yutan Gizli Tehlike: Zemin Neden ÇÖKER?",
+    "status": "yüklendi",
+    "video_id": "ainhbu1Zh3k",
+    "publish_at": "2026-12-09T19:00:00+03:00",
+    "comment": "Sizce bir yapının güvenli olmasında en kritik faktör nedir: Doğru malzeme mi, yoksa kusursuz zemin analizi mi? Yorumlarda tartışalım! 👇",
+    "playlist": "Doğanın Gücü: Afetler ve Canlılar",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20261210-0019_fay-hatti-olmayan-yerde-deprem-nasil-olur#short1",
+    "title": "Mississippi Nehri Nasıl Ters Aktı?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "ZyjdV1NllEk",
+    "publish_at": "2026-12-11T12:00:00+03:00",
+    "comment": "Sizce fay hattı olmayan bir yerde deprem yaşanabilir mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/ZpYq90a7ykw",
+    "long_video": "ZpYq90a7ykw",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261210-0019_fay-hatti-olmayan-yerde-deprem-nasil-olur#short2",
+    "title": "Haritada Fay Yokken 20 Bin Kişi Nasıl Öldü?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "7ZQTb35DhCw",
+    "publish_at": "2026-12-11T21:00:00+03:00",
+    "comment": "Yaşadığınız bölgenin deprem haritasına gerçekten güveniyor musunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/ZpYq90a7ykw",
+    "long_video": "ZpYq90a7ykw",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261210-0019_fay-hatti-olmayan-yerde-deprem-nasil-olur",
+    "title": "Fay Hattı OLMAYAN Yerde Deprem Nasıl Olur?",
+    "status": "yüklendi",
+    "video_id": "ZpYq90a7ykw",
+    "publish_at": "2026-12-10T19:00:00+03:00",
+    "comment": "Sizce bir fay hattının yüzyıllarca hiç hareket etmemesi onu güvenli mi yapar, yoksa çok daha tehlikeli mi? 👇",
+    "playlist": "Doğanın Gücü: Afetler ve Canlılar",
+    "playlist_done": true
   }
 ]
