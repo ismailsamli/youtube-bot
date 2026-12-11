@@ -1,72 +1,24 @@
 {
-  "from": "2026-11-13",
-  "to": "2026-12-04",
+  "from": "2026-11-20",
+  "to": "2026-12-11",
   "total": {
-    "views": 2011,
+    "views": 2333,
     "subscribersGained": 4,
-    "subscribersLost": 0,
-    "estimatedMinutesWatched": 1502
+    "subscribersLost": 1,
+    "estimatedMinutesWatched": 1529
   },
   "traffic": {
-    "SHORTS": 981,
-    "RELATED_VIDEO": 456,
-    "SUBSCRIBER": 297,
-    "YT_SEARCH": 212,
-    "YT_CHANNEL": 29,
-    "NO_LINK_OTHER": 18,
-    "PLAYLIST": 10,
-    "YT_OTHER_PAGE": 8
+    "SHORTS": 773,
+    "SUBSCRIBER": 757,
+    "RELATED_VIDEO": 508,
+    "YT_SEARCH": 231,
+    "YT_CHANNEL": 22,
+    "NO_LINK_OTHER": 17,
+    "PLAYLIST": 12,
+    "YT_OTHER_PAGE": 10,
+    "EXT_URL": 1
   },
   "daily": [
-    [
-      "2026-11-13",
-      6,
-      0,
-      0,
-      9
-    ],
-    [
-      "2026-11-14",
-      14,
-      0,
-      0,
-      7
-    ],
-    [
-      "2026-11-15",
-      155,
-      0,
-      0,
-      10
-    ],
-    [
-      "2026-11-16",
-      24,
-      0,
-      0,
-      271
-    ],
-    [
-      "2026-11-17",
-      249,
-      0,
-      0,
-      61
-    ],
-    [
-      "2026-11-18",
-      305,
-      1,
-      0,
-      127
-    ],
-    [
-      "2026-11-19",
-      184,
-      0,
-      0,
-      49
-    ],
     [
       "2026-11-20",
       142,
@@ -150,47 +102,96 @@
       0,
       0,
       68
+    ],
+    [
+      "2026-12-02",
+      104,
+      0,
+      1,
+      95
+    ],
+    [
+      "2026-12-03",
+      328,
+      0,
+      0,
+      97
+    ],
+    [
+      "2026-12-04",
+      152,
+      0,
+      0,
+      17
+    ],
+    [
+      "2026-12-05",
+      60,
+      1,
+      0,
+      45
+    ],
+    [
+      "2026-12-06",
+      159,
+      0,
+      0,
+      71
+    ],
+    [
+      "2026-12-07",
+      107,
+      0,
+      0,
+      87
+    ],
+    [
+      "2026-12-08",
+      349,
+      0,
+      0,
+      150
     ]
   ],
   "videos": [
     {
-      "video": "k1SG6EdTCKI",
-      "views": 170,
-      "estimatedMinutesWatched": 74,
-      "averageViewDuration": 80,
-      "averageViewPercentage": 13.61,
+      "video": "Zq4MrmgaCY8",
+      "views": 386,
+      "estimatedMinutesWatched": 267,
+      "averageViewDuration": 107,
+      "averageViewPercentage": 18.16,
       "subscribersGained": 1,
-      "likes": 0,
+      "likes": 4,
       "comments": 1,
       "shares": 0,
       "type": "VIDEO",
-      "title": "Herodot’un Bahsettiği YERALTI Labirenti Bulundu mu?"
+      "title": "?"
     },
     {
-      "video": "Mu-Ch-lir3A",
-      "views": 152,
-      "estimatedMinutesWatched": 23,
-      "averageViewDuration": 27,
-      "averageViewPercentage": 48.27,
+      "video": "tyrCG4l4q9g",
+      "views": 142,
+      "estimatedMinutesWatched": 6,
+      "averageViewDuration": 12,
+      "averageViewPercentage": 23.55,
       "subscribersGained": 0,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "type": "SHORT",
-      "title": "Karadeniz'deki Patlamaya Hazır Dev Saatli Bomba"
+      "title": "Ölü Deniz'de Bulunan 64 Gizli Hazinenin Haritası"
     },
     {
-      "video": "VpUT5N236SM",
-      "views": 136,
-      "estimatedMinutesWatched": 11,
-      "averageViewDuration": 12,
-      "averageViewPercentage": 24.47,
+      "video": "IIE9Ka4U4Zo",
+      "views": 135,
+      "estimatedMinutesWatched": 96,
+      "averageViewDuration": 185,
+      "averageViewPercentage": 38.4,
       "subscribersGained": 0,
-      "likes": 2,
-      "comments": 1,
+      "likes": 0,
+      "comments": 0,
       "shares": 0,
-      "type": "SHORT",
-      "title": "Uykudaki Görünmez Kilit: Beyin Sizi Nasıl Koruyor?"
+      "type": "VIDEO",
+      "title": "?"
     },
     {
       "video": "bf8Cnq3VZMo",
@@ -206,19 +207,6 @@
       "title": "İnsan Bedeninin Gizli SINIRI: 4 Dakika"
     },
     {
-      "video": "z83jd5gsGGE",
-      "views": 117,
-      "estimatedMinutesWatched": 14,
-      "averageViewDuration": 26,
-      "averageViewPercentage": 47.83,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 1,
-      "shares": 0,
-      "type": "SHORT",
-      "title": "Bermuda Şeytan Üçgeni Gemileri Nasıl Yutuyor?"
-    },
-    {
       "video": "4ZQyfn-sVGA",
       "views": 98,
       "estimatedMinutesWatched": 63,
@@ -232,17 +220,30 @@
       "title": "Dağların Tepesindeki Gizli TSUNAMİ: Buzul Gölleri"
     },
     {
-      "video": "_Vb37QWQkW4",
+      "video": "5QfULqhimjk",
       "views": 97,
-      "estimatedMinutesWatched": 10,
-      "averageViewDuration": 16,
-      "averageViewPercentage": 29.28,
+      "estimatedMinutesWatched": 99,
+      "averageViewDuration": 118,
+      "averageViewPercentage": 23.43,
       "subscribersGained": 0,
       "likes": 1,
       "comments": 1,
       "shares": 0,
+      "type": "VIDEO",
+      "title": "İnsan Türü Yokken Yapılan 476.000 Yıllık AHŞAP Yapı"
+    },
+    {
+      "video": "YiVSb3jIsGk",
+      "views": 97,
+      "estimatedMinutesWatched": 3,
+      "averageViewDuration": 20,
+      "averageViewPercentage": 36.84,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
       "type": "SHORT",
-      "title": "Uyanıkken Felç Kalmak: Karabasan Gerçeği"
+      "title": "300 Yıllık Roma Gizemini Çözen Amatör Zanaatkâr"
     },
     {
       "video": "8fp5a80tJ2o",
@@ -258,47 +259,34 @@
       "title": "?"
     },
     {
-      "video": "CGXrz4JhRzg",
-      "views": 89,
-      "estimatedMinutesWatched": 11,
-      "averageViewDuration": 22,
-      "averageViewPercentage": 42.42,
-      "subscribersGained": 0,
-      "likes": 2,
-      "comments": 1,
-      "shares": 0,
-      "type": "SHORT",
-      "title": "Yüzyıllardır Gizlenen Yeraltı Labirenti Neden Saklanıyor?"
-    },
-    {
-      "video": "PYUlzZZ3nU4",
+      "video": "k1SG6EdTCKI",
       "views": 83,
-      "estimatedMinutesWatched": 48,
-      "averageViewDuration": 114,
-      "averageViewPercentage": 207.36000000000004,
+      "estimatedMinutesWatched": 26,
+      "averageViewDuration": 90,
+      "averageViewPercentage": 15.329999999999998,
       "subscribersGained": 0,
       "likes": 0,
-      "comments": 1,
+      "comments": 0,
       "shares": 0,
-      "type": "SHORT",
-      "title": "Mısır'daki Gizemli Yeraltı Labirenti Neden Yasaklandı?"
+      "type": "VIDEO",
+      "title": "Herodot’un Bahsettiği YERALTI Labirenti Bulundu mu?"
     },
     {
-      "video": "wJ-vwqAD7wE",
-      "views": 83,
-      "estimatedMinutesWatched": 4,
-      "averageViewDuration": 16,
-      "averageViewPercentage": 28.859999999999996,
+      "video": "hgv3PoBnzVg",
+      "views": 77,
+      "estimatedMinutesWatched": 3,
+      "averageViewDuration": 20,
+      "averageViewPercentage": 34.69,
       "subscribersGained": 0,
-      "likes": 1,
-      "comments": 1,
+      "likes": 0,
+      "comments": 2,
       "shares": 0,
       "type": "SHORT",
-      "title": "Göbeklitepe'deki Taşlara Kazınan 12 Bin Yıllık Gizem"
+      "title": "Dünyanın Dönüşünü Değiştiren Mega Depremler"
     },
     {
       "video": "MG7mxFnnTDM",
-      "views": 73,
+      "views": 75,
       "estimatedMinutesWatched": 70,
       "averageViewDuration": 110,
       "averageViewPercentage": 21.99,
@@ -311,10 +299,10 @@
     },
     {
       "video": "WSxKs_dmlDM",
-      "views": 72,
+      "views": 73,
       "estimatedMinutesWatched": 7,
-      "averageViewDuration": 20,
-      "averageViewPercentage": 40.95,
+      "averageViewDuration": 19,
+      "averageViewPercentage": 39.04,
       "subscribersGained": 0,
       "likes": 1,
       "comments": 0,
@@ -323,30 +311,56 @@
       "title": "?"
     },
     {
-      "video": "_uhR-_Zhqew",
+      "video": "vVYfLG4RpTI",
       "views": 71,
-      "estimatedMinutesWatched": 4,
-      "averageViewDuration": 13,
-      "averageViewPercentage": 24.62,
+      "estimatedMinutesWatched": 2,
+      "averageViewDuration": 9,
+      "averageViewPercentage": 18.19,
       "subscribersGained": 0,
       "likes": 0,
-      "comments": 1,
+      "comments": 0,
+      "shares": 0,
+      "type": "VIDEO",
+      "title": "?"
+    },
+    {
+      "video": "VpUT5N236SM",
+      "views": 65,
+      "estimatedMinutesWatched": 5,
+      "averageViewDuration": 13,
+      "averageViewPercentage": 26.780000000000005,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
       "shares": 0,
       "type": "SHORT",
-      "title": "12.000 Yıl Önce Dünyayı Donduran Büyük Felaket"
+      "title": "Uykudaki Görünmez Kilit: Beyin Sizi Nasıl Koruyor?"
     },
     {
       "video": "VP0L8NDHINw",
-      "views": 57,
+      "views": 60,
       "estimatedMinutesWatched": 58,
-      "averageViewDuration": 145,
-      "averageViewPercentage": 28.49,
+      "averageViewDuration": 138,
+      "averageViewPercentage": 27.250000000000004,
       "subscribersGained": 0,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "type": "VIDEO",
       "title": "Pasifik Isınınca Türkiye Neden KAVRULUYOR?"
+    },
+    {
+      "video": "G6PywN_zXAg",
+      "views": 52,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 11,
+      "averageViewPercentage": 20.84,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "type": "VIDEO",
+      "title": "?"
     },
     {
       "video": "AEh8A5b2ajw",
@@ -375,17 +389,17 @@
       "title": "4 Dakika Sınırı: İnsan Bedeninin En Büyük Psikolojik Barajı"
     },
     {
-      "video": "-Q7UEZ3R8aM",
-      "views": 39,
-      "estimatedMinutesWatched": 65,
-      "averageViewDuration": 116,
-      "averageViewPercentage": 19.38,
+      "video": "CgFfuKUbg6M",
+      "views": 40,
+      "estimatedMinutesWatched": 3,
+      "averageViewDuration": 11,
+      "averageViewPercentage": 20.75,
       "subscribersGained": 0,
       "likes": 0,
-      "comments": 1,
+      "comments": 2,
       "shares": 0,
-      "type": "VIDEO",
-      "title": "Bermuda Şeytan Üçgeni Aslında Neden GEMİ YUTUYOR?"
+      "type": "SHORT",
+      "title": "Japonya'yı Vuran Hayalet Felaket: Yetim Tsunami"
     },
     {
       "video": "5XRl1QEul2c",
@@ -401,43 +415,69 @@
       "title": "Silikon Vadisi'nin En Büyük Skandalı Nasıl Çöktü?"
     },
     {
-      "video": "5QfULqhimjk",
-      "views": 26,
-      "estimatedMinutesWatched": 55,
-      "averageViewDuration": 153,
-      "averageViewPercentage": 30.45,
+      "video": "_Vb37QWQkW4",
+      "views": 33,
+      "estimatedMinutesWatched": 3,
+      "averageViewDuration": 20,
+      "averageViewPercentage": 36.05,
       "subscribersGained": 0,
-      "likes": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "type": "SHORT",
+      "title": "Uyanıkken Felç Kalmak: Karabasan Gerçeği"
+    },
+    {
+      "video": "pM9TqpQcCgo",
+      "views": 33,
+      "estimatedMinutesWatched": 49,
+      "averageViewDuration": 133,
+      "averageViewPercentage": 25.619999999999997,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "type": "VIDEO",
+      "title": "Ekrandan Kaybolan Gizemli Yayınlar Neden SİLİNDİ?"
+    },
+    {
+      "video": "iOcW3CkczUU",
+      "views": 25,
+      "estimatedMinutesWatched": 32,
+      "averageViewDuration": 64,
+      "averageViewPercentage": 14.14,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "type": "VIDEO",
+      "title": "Türkiye Faylarından Kat Kat Büyük: DÜNYAYI Yıkacak Mega Kırılma"
+    },
+    {
+      "video": "uJPN72TtDvc",
+      "views": 25,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 2,
+      "averageViewPercentage": 5.08,
+      "subscribersGained": 0,
+      "likes": 0,
       "comments": 0,
       "shares": 0,
       "type": "VIDEO",
-      "title": "İnsan Türü Yokken Yapılan 476.000 Yıllık AHŞAP Yapı"
+      "title": "?"
     },
     {
       "video": "Xv9OW2sP4m0",
-      "views": 22,
+      "views": 24,
       "estimatedMinutesWatched": 2,
       "averageViewDuration": 24,
-      "averageViewPercentage": 40.79,
+      "averageViewPercentage": 41.85,
       "subscribersGained": 0,
       "likes": 0,
       "comments": 1,
       "shares": 0,
       "type": "SHORT",
       "title": "Bacaklardaki Yanma Hissinin Gerçek Nedeni Laktik Asit Değil mi?"
-    },
-    {
-      "video": "cPtNkIWZeRQ",
-      "views": 20,
-      "estimatedMinutesWatched": 48,
-      "averageViewDuration": 151,
-      "averageViewPercentage": 26.68,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 1,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "Karabasan Aslında Nedir? Beyninizin Uykudaki Tehlikeli KİLİDİ"
     },
     {
       "video": "wm7I72r7eyU",
@@ -466,6 +506,32 @@
       "title": "Uçaktan Atlayıp Yok Olan Adam: D.B. Cooper'ı BİLİM Çözüyor"
     },
     {
+      "video": "nsIPFuWmOmA",
+      "views": 17,
+      "estimatedMinutesWatched": 2,
+      "averageViewDuration": 21,
+      "averageViewPercentage": 40.82,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "type": "VIDEO",
+      "title": "?"
+    },
+    {
+      "video": "CvjbRKEqzV4",
+      "views": 15,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 4,
+      "averageViewPercentage": 9.11,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "type": "VIDEO",
+      "title": "?"
+    },
+    {
       "video": "eCZL068REVA",
       "views": 15,
       "estimatedMinutesWatched": 2,
@@ -479,34 +545,8 @@
       "title": "Rüyadayken Dış Dünyaya Mesaj Göndermek Mümkün mü?"
     },
     {
-      "video": "CvjbRKEqzV4",
-      "views": 14,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 5,
-      "averageViewPercentage": 9.35,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "?"
-    },
-    {
-      "video": "hMwBiXWw1DE",
-      "views": 14,
-      "estimatedMinutesWatched": 13,
-      "averageViewDuration": 96,
-      "averageViewPercentage": 19.23,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 1,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "Türkiye'nin En Büyük FAİZ Vurgunu: Banker Kastelli"
-    },
-    {
       "video": "k7gtcMbjLNI",
-      "views": 14,
+      "views": 15,
       "estimatedMinutesWatched": 4,
       "averageViewDuration": 37,
       "averageViewPercentage": 69.87,
@@ -516,6 +556,19 @@
       "shares": 0,
       "type": "SHORT",
       "title": "Bilim D.B. Cooper Gizemini Çözüyor: Kravattaki İpucu"
+    },
+    {
+      "video": "kfRwXVPLLV4",
+      "views": 14,
+      "estimatedMinutesWatched": 13,
+      "averageViewDuration": 79,
+      "averageViewPercentage": 15.09,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "type": "VIDEO",
+      "title": "Okyanus Isındı, TÜRKİYE Kurudu: El Niño Gerçeği"
     },
     {
       "video": "RfMVGTEkV-o",
@@ -531,37 +584,11 @@
       "title": "Yeraltında 110 Milyon Litre Su PATLARSA? (Chasnala)"
     },
     {
-      "video": "-NvMLk_uo34",
-      "views": 11,
-      "estimatedMinutesWatched": 240,
-      "averageViewDuration": 4811,
-      "averageViewPercentage": 1132.22,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "Tarihin En BÜYÜK Vurgunu: 65 Milyar Dolar Nasıl Yok Oldu?"
-    },
-    {
-      "video": "8mr_X_r_0Do",
-      "views": 11,
-      "estimatedMinutesWatched": 10,
-      "averageViewDuration": 120,
-      "averageViewPercentage": 22.91,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "Bütün Kameralar İzlerken Nasıl YOK Oldu?"
-    },
-    {
-      "video": "Bejw5LtvbwQ",
-      "views": 11,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 6,
-      "averageViewPercentage": 13.350000000000001,
+      "video": "rEHJcWct91Y",
+      "views": 12,
+      "estimatedMinutesWatched": 19,
+      "averageViewDuration": 144,
+      "averageViewPercentage": 24.24,
       "subscribersGained": 0,
       "likes": 0,
       "comments": 0,
@@ -583,6 +610,19 @@
       "title": "Hiç VAR OLMAYAN Kripto Para 4 Milyar Doları Nasıl Çaldı?"
     },
     {
+      "video": "cOHvQa1Lc_I",
+      "views": 11,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 6,
+      "averageViewPercentage": 13.87,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "type": "SHORT",
+      "title": "Roma Bu Kusursuz Nesneyi Neden Tarihten Gizledi?"
+    },
+    {
       "video": "RTF60mNw43c",
       "views": 10,
       "estimatedMinutesWatched": 1,
@@ -596,17 +636,17 @@
       "title": "3000 Metreden Boşluğa Atlayan Adam: D.B. Cooper Sırrı"
     },
     {
-      "video": "r9v1REYPnb0",
-      "views": 9,
-      "estimatedMinutesWatched": 8,
-      "averageViewDuration": 98,
-      "averageViewPercentage": 22.61,
+      "video": "EElGoUYJ8C0",
+      "views": 8,
+      "estimatedMinutesWatched": 5,
+      "averageViewDuration": 71,
+      "averageViewPercentage": 15.439999999999998,
       "subscribersGained": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "shares": 0,
       "type": "VIDEO",
-      "title": "Açık Denizde 438 Gün: Okyanusta Nasıl SAĞ Kaldı?"
+      "title": "Ahit Sandığı Aslında NEREDE? Gerçek Arkeolojik Rotalar"
     },
     {
       "video": "IN2QXdB4J8w",
@@ -635,24 +675,11 @@
       "title": "Hiç Var Olmayan Kripto Para 4 Milyar Doları Nasıl Çaldı?"
     },
     {
-      "video": "0_s3Of1s52g",
+      "video": "Bejw5LtvbwQ",
       "views": 7,
       "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "averageViewPercentage": 0,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "Tek Bir Çalışan 233 Yıllık Bankayı Nasıl BATIRDI? | Barings Skandalı"
-    },
-    {
-      "video": "IIE9Ka4U4Zo",
-      "views": 6,
-      "estimatedMinutesWatched": 4,
-      "averageViewDuration": 45,
-      "averageViewPercentage": 9.48,
+      "averageViewDuration": 11,
+      "averageViewPercentage": 23.25,
       "subscribersGained": 0,
       "likes": 0,
       "comments": 0,
@@ -661,17 +688,56 @@
       "title": "?"
     },
     {
-      "video": "mTI6Q0t7AQE",
-      "views": 5,
-      "estimatedMinutesWatched": 4,
-      "averageViewDuration": 143,
-      "averageViewPercentage": 28.23,
+      "video": "Z_QhoaEMaNU",
+      "views": 6,
+      "estimatedMinutesWatched": 11,
+      "averageViewDuration": 139,
+      "averageViewPercentage": 25.95,
       "subscribersGained": 0,
-      "likes": 1,
+      "likes": 0,
       "comments": 0,
       "shares": 0,
       "type": "VIDEO",
-      "title": "Çernobil Neden 40 Yıldır Bir Türlü TEMİZLENEMİYOR?"
+      "title": "Roma’nın 300 Yıllık Sırrını Bir Amatör Nasıl ÇÖZDÜ?"
+    },
+    {
+      "video": "_uhR-_Zhqew",
+      "views": 6,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "type": "SHORT",
+      "title": "12.000 Yıl Önce Dünyayı Donduran Büyük Felaket"
+    },
+    {
+      "video": "DZQ9qARAwdk",
+      "views": 5,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 21,
+      "averageViewPercentage": 4.14,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "type": "VIDEO",
+      "title": "Sivrisinekler Sizi Isırırken Neden HİÇBİR ŞEY Hissetmezsiniz?"
+    },
+    {
+      "video": "cPtNkIWZeRQ",
+      "views": 5,
+      "estimatedMinutesWatched": 15,
+      "averageViewDuration": 219,
+      "averageViewPercentage": 38.79,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "type": "VIDEO",
+      "title": "Karabasan Aslında Nedir? Beyninizin Uykudaki Tehlikeli KİLİDİ"
     },
     {
       "video": "0vQrn4-7Ako",
@@ -687,30 +753,17 @@
       "title": "1.5 Milyar Euro Harcanan Dev Çelik Kubbe Çernobil'i Çözdü mü?"
     },
     {
-      "video": "9PdWwb4h8J4",
+      "video": "CbrWm4G9oW8",
       "views": 4,
       "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "averageViewPercentage": 0,
+      "averageViewDuration": 9,
+      "averageViewPercentage": 22.7,
       "subscribersGained": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "type": "SHORT",
-      "title": "88888: 233 Yıllık Bir Bankayı Batıran Gizli Hesap"
-    },
-    {
-      "video": "DZQ9qARAwdk",
-      "views": 4,
-      "estimatedMinutesWatched": 1,
-      "averageViewDuration": 21,
-      "averageViewPercentage": 4.14,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 1,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "Sivrisinekler Sizi Isırırken Neden HİÇBİR ŞEY Hissetmezsiniz?"
+      "title": "Mısır'ın Yeraltı Labirenti Neden Hâlâ Kazılamıyor?"
     },
     {
       "video": "M3tnL8Ddi7U",
@@ -739,69 +792,17 @@
       "title": "Tek Damla Kanla Gelen 9 Milyar Dolarlık Yalan"
     },
     {
-      "video": "fxDHkXSo20c",
+      "video": "r9v1REYPnb0",
       "views": 4,
-      "estimatedMinutesWatched": 17,
-      "averageViewDuration": 276,
-      "averageViewPercentage": 55.46,
+      "estimatedMinutesWatched": 7,
+      "averageViewDuration": 417,
+      "averageViewPercentage": 96.3,
       "subscribersGained": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "type": "VIDEO",
-      "title": "Atlantik'te Kaybolan Uçak: 41 Yıl Sonra Bulunan O Sır"
-    },
-    {
-      "video": "CDvCz4oy0Sk",
-      "views": 3,
-      "estimatedMinutesWatched": 2,
-      "averageViewDuration": 136,
-      "averageViewPercentage": 31.86,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "Okyanusun Ortasında 76 Gün: Kurtulmanın Yolu Neydi?"
-    },
-    {
-      "video": "VphrcF21F4I",
-      "views": 3,
-      "estimatedMinutesWatched": 2,
-      "averageViewDuration": 50,
-      "averageViewPercentage": 10.7,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "Vücudunuz Gözlerinizin Var Olduğunu BİLMİYOR"
-    },
-    {
-      "video": "xRdDZqmYfMQ",
-      "views": 3,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 0,
-      "averageViewPercentage": 0,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "Mağarada 18 Gün: Çocukları Neden UYUTARAK Çıkardılar?"
-    },
-    {
-      "video": "5BG2pYSLK7I",
-      "views": 2,
-      "estimatedMinutesWatched": 1,
-      "averageViewDuration": 38,
-      "averageViewPercentage": 7.28,
-      "subscribersGained": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "type": "VIDEO",
-      "title": "Beyniniz Size Her Gün Bu 5 YALANI Söylüyor"
+      "title": "Açık Denizde 438 Gün: Okyanusta Nasıl SAĞ Kaldı?"
     }
   ],
   "anlik": {
@@ -1121,7 +1122,7 @@
       "publish_at": "2026-10-28T12:00:00+03:00"
     },
     "COj0XwTtqjU": {
-      "views": 70,
+      "views": 71,
       "likes": 2,
       "comments": 1,
       "duration": "PT26S",
@@ -1166,7 +1167,7 @@
       "publish_at": "2026-10-29T15:00:00+03:00"
     },
     "9izZBPqO2qw": {
-      "views": 662,
+      "views": 663,
       "likes": 4,
       "comments": 1,
       "duration": "PT6M40S",
@@ -1184,7 +1185,7 @@
       "publish_at": "2026-10-29T19:00:00+03:00"
     },
     "CbrWm4G9oW8": {
-      "views": 9,
+      "views": 12,
       "likes": 1,
       "comments": 1,
       "duration": "PT42S",
@@ -1247,7 +1248,7 @@
       "publish_at": "2026-10-31T15:00:00+03:00"
     },
     "xRdDZqmYfMQ": {
-      "views": 26,
+      "views": 27,
       "likes": 1,
       "comments": 1,
       "duration": "PT6M51S",
@@ -1274,7 +1275,7 @@
       "publish_at": "2026-11-01T12:00:00+03:00"
     },
     "r_g7KurBTcw": {
-      "views": 10,
+      "views": 11,
       "likes": 1,
       "comments": 1,
       "duration": "PT44S",
@@ -1301,7 +1302,7 @@
       "publish_at": "2026-11-01T21:00:00+03:00"
     },
     "JOy86A27E8U": {
-      "views": 59,
+      "views": 60,
       "likes": 1,
       "comments": 1,
       "duration": "PT34S",
@@ -1364,7 +1365,7 @@
       "publish_at": "2026-11-03T19:00:00+03:00"
     },
     "dhV2Qy9SvcY": {
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "duration": "PT59S",
@@ -1436,7 +1437,7 @@
       "publish_at": "2026-11-05T19:00:00+03:00"
     },
     "-PfpHUgidVU": {
-      "views": 9,
+      "views": 11,
       "likes": 1,
       "comments": 1,
       "duration": "PT51S",
@@ -1517,7 +1518,7 @@
       "publish_at": "2026-11-08T19:00:00+03:00"
     },
     "0_s3Of1s52g": {
-      "views": 45,
+      "views": 46,
       "likes": 0,
       "comments": 1,
       "duration": "PT8M56S",
@@ -1598,7 +1599,7 @@
       "publish_at": "2026-11-17T12:00:00+03:00"
     },
     "k1SG6EdTCKI": {
-      "views": 170,
+      "views": 172,
       "likes": 0,
       "comments": 1,
       "duration": "PT9M52S",
@@ -1697,7 +1698,7 @@
       "publish_at": "2026-11-21T19:00:00+03:00"
     },
     "Xv9OW2sP4m0": {
-      "views": 22,
+      "views": 24,
       "likes": 0,
       "comments": 1,
       "duration": "PT59S",
@@ -1715,7 +1716,7 @@
       "publish_at": "2026-11-22T21:00:00+03:00"
     },
     "MG7mxFnnTDM": {
-      "views": 74,
+      "views": 75,
       "likes": 0,
       "comments": 1,
       "duration": "PT8M21S",
@@ -1733,7 +1734,7 @@
       "publish_at": "2026-11-23T19:00:00+03:00"
     },
     "DZQ9qARAwdk": {
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "duration": "PT8M43S",
@@ -1805,7 +1806,7 @@
       "publish_at": "2026-11-27T19:00:00+03:00"
     },
     "9diDpcjHZOo": {
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "duration": "PT51S",
@@ -1823,7 +1824,7 @@
       "publish_at": "2026-11-28T21:00:00+03:00"
     },
     "VP0L8NDHINw": {
-      "views": 59,
+      "views": 60,
       "likes": 1,
       "comments": 1,
       "duration": "PT8M30S",
@@ -1877,7 +1878,7 @@
       "publish_at": "2026-11-29T19:00:00+03:00"
     },
     "5QfULqhimjk": {
-      "views": 82,
+      "views": 97,
       "likes": 1,
       "comments": 1,
       "duration": "PT8M25S",
@@ -1904,16 +1905,16 @@
       "publish_at": "2026-12-02T21:00:00+03:00"
     },
     "EElGoUYJ8C0": {
-      "views": 6,
+      "views": 9,
       "likes": 0,
-      "comments": 1,
+      "comments": 2,
       "duration": "PT7M40S",
       "type": "VIDEO",
       "title": "Ahit Sandığı Aslında NEREDE? Gerçek Arkeolojik Rotalar",
       "publish_at": "2026-12-02T19:00:00+03:00"
     },
     "XKYKtXEPAe8": {
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "duration": "PT58S",
@@ -1921,26 +1922,8 @@
       "title": "Babil Kudüs'ü Yağmaladı Ama Ahit Sandığı Neredeydi?",
       "publish_at": "2026-12-03T12:00:00+03:00"
     },
-    "CgFfuKUbg6M": {
-      "views": 2,
-      "likes": 0,
-      "comments": 0,
-      "duration": "PT56S",
-      "type": "SHORT",
-      "title": "Japonya'yı Vuran Hayalet Felaket: Yetim Tsunami",
-      "publish_at": "2026-12-04T12:00:00+03:00"
-    },
-    "hgv3PoBnzVg": {
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "duration": "PT58S",
-      "type": "SHORT",
-      "title": "Dünyanın Dönüşünü Değiştiren Mega Depremler",
-      "publish_at": "2026-12-04T21:00:00+03:00"
-    },
     "tyrCG4l4q9g": {
-      "views": 143,
+      "views": 142,
       "likes": 0,
       "comments": 1,
       "duration": "PT55S",
@@ -1949,18 +1932,153 @@
       "publish_at": "2026-12-03T21:00:00+03:00"
     },
     "iOcW3CkczUU": {
-      "views": 16,
+      "views": 26,
       "likes": 0,
       "comments": 1,
       "duration": "PT7M36S",
       "type": "VIDEO",
       "title": "Türkiye Faylarından Kat Kat Büyük: DÜNYAYI Yıkacak Mega Kırılma",
       "publish_at": "2026-12-03T19:00:00+03:00"
+    },
+    "CgFfuKUbg6M": {
+      "views": 40,
+      "likes": 0,
+      "comments": 2,
+      "duration": "PT56S",
+      "type": "SHORT",
+      "title": "Japonya'yı Vuran Hayalet Felaket: Yetim Tsunami",
+      "publish_at": "2026-12-04T12:00:00+03:00"
+    },
+    "hgv3PoBnzVg": {
+      "views": 77,
+      "likes": 0,
+      "comments": 2,
+      "duration": "PT58S",
+      "type": "SHORT",
+      "title": "Dünyanın Dönüşünü Değiştiren Mega Depremler",
+      "publish_at": "2026-12-04T21:00:00+03:00"
+    },
+    "pM9TqpQcCgo": {
+      "views": 33,
+      "likes": 0,
+      "comments": 1,
+      "duration": "PT8M40S",
+      "type": "VIDEO",
+      "title": "Ekrandan Kaybolan Gizemli Yayınlar Neden SİLİNDİ?",
+      "publish_at": "2026-12-05T19:00:00+03:00"
+    },
+    "kfRwXVPLLV4": {
+      "views": 17,
+      "likes": 0,
+      "comments": 1,
+      "duration": "PT8M48S",
+      "type": "VIDEO",
+      "title": "Okyanus Isındı, TÜRKİYE Kurudu: El Niño Gerçeği",
+      "publish_at": "2026-12-06T19:00:00+03:00"
+    },
+    "Z_QhoaEMaNU": {
+      "views": 6,
+      "likes": 0,
+      "comments": 2,
+      "duration": "PT8M56S",
+      "type": "VIDEO",
+      "title": "Roma’nın 300 Yıllık Sırrını Bir Amatör Nasıl ÇÖZDÜ?",
+      "publish_at": "2026-12-07T19:00:00+03:00"
+    },
+    "cOHvQa1Lc_I": {
+      "views": 13,
+      "likes": 0,
+      "comments": 1,
+      "duration": "PT50S",
+      "type": "SHORT",
+      "title": "Roma Bu Kusursuz Nesneyi Neden Tarihten Gizledi?",
+      "publish_at": "2026-12-08T12:00:00+03:00"
+    },
+    "YiVSb3jIsGk": {
+      "views": 93,
+      "likes": 0,
+      "comments": 1,
+      "duration": "PT56S",
+      "type": "SHORT",
+      "title": "300 Yıllık Roma Gizemini Çözen Amatör Zanaatkâr",
+      "publish_at": "2026-12-08T21:00:00+03:00"
+    },
+    "d-knE3Xxqr8": {
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "duration": "PT9M44S",
+      "type": "VIDEO",
+      "title": "Kanyonlar Yarılmadan Önce Yeryüzü NASILDI?",
+      "publish_at": "2026-12-08T19:00:00+03:00"
+    },
+    "ainhbu1Zh3k": {
+      "views": 1,
+      "likes": 0,
+      "comments": 2,
+      "duration": "PT8M46S",
+      "type": "VIDEO",
+      "title": "Dev Yapıları Yutan Gizli Tehlike: Zemin Neden ÇÖKER?",
+      "publish_at": "2026-12-09T19:00:00+03:00"
+    },
+    "ZyjdV1NllEk": {
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT51S",
+      "type": "SHORT",
+      "title": "Mississippi Nehri Nasıl Ters Aktı?",
+      "publish_at": "2026-12-11T12:00:00+03:00"
+    },
+    "7ZQTb35DhCw": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT55S",
+      "type": "SHORT",
+      "title": "Haritada Fay Yokken 20 Bin Kişi Nasıl Öldü?",
+      "publish_at": "2026-12-11T21:00:00+03:00"
+    },
+    "ZpYq90a7ykw": {
+      "views": 1,
+      "likes": 0,
+      "comments": 2,
+      "duration": "PT8M44S",
+      "type": "VIDEO",
+      "title": "Fay Hattı OLMAYAN Yerde Deprem Nasıl Olur?",
+      "publish_at": "2026-12-10T19:00:00+03:00"
+    },
+    "T6DkgCW2i6s": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT44S",
+      "type": "SHORT",
+      "title": "Kasasından Sahte Milyonlar Çıkan Kibrit Kralı",
+      "publish_at": "2026-12-12T12:00:00+03:00"
+    },
+    "4ReeCbJZViY": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT40S",
+      "type": "SHORT",
+      "title": "Kibrit Satarak Devletleri Haraca Bağlayan Adam",
+      "publish_at": "2026-12-12T21:00:00+03:00"
+    },
+    "pxOI_LymUvA": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT9M54S",
+      "type": "VIDEO",
+      "title": "Bir KİBRİTLE Dünyayı Dolandıran Adam: Ivar Kreuger",
+      "publish_at": "2026-12-11T19:00:00+03:00"
     }
   },
   "kanal": {
-    "viewCount": 24538,
-    "subscriberCount": 164,
-    "videoCount": 137
+    "viewCount": 25436,
+    "subscriberCount": 165,
+    "videoCount": 153
   }
 }
