@@ -1617,6 +1617,39 @@
     "publish_at": "2026-12-10T19:00:00+03:00",
     "comment": "Sizce bir fay hattının yüzyıllarca hiç hareket etmemesi onu güvenli mi yapar, yoksa çok daha tehlikeli mi? 👇",
     "playlist": "Doğanın Gücü: Afetler ve Canlılar",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20261211-0144_bir-kibritle-dunyayi-dolandiran-adam-ivar-kreuger#short1",
+    "title": "Kasasından Sahte Milyonlar Çıkan Kibrit Kralı",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "T6DkgCW2i6s",
+    "publish_at": "2026-12-12T12:00:00+03:00",
+    "comment": "Sizce bir insan tüm dünyayı tek başına nasıl kandırabilir?\n\nHikâyenin tamamı burada 👉 https://youtu.be/pxOI_LymUvA",
+    "long_video": "pxOI_LymUvA",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261211-0144_bir-kibritle-dunyayi-dolandiran-adam-ivar-kreuger#short2",
+    "title": "Kibrit Satarak Devletleri Haraca Bağlayan Adam",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "4ReeCbJZViY",
+    "publish_at": "2026-12-12T21:00:00+03:00",
+    "comment": "Günümüzde benzer bir finansal tezgâh kurulabilir mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/pxOI_LymUvA",
+    "long_video": "pxOI_LymUvA",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261211-0144_bir-kibritle-dunyayi-dolandiran-adam-ivar-kreuger",
+    "title": "Bir KİBRİTLE Dünyayı Dolandıran Adam: Ivar Kreuger",
+    "status": "yüklendi",
+    "video_id": "pxOI_LymUvA",
+    "publish_at": "2026-12-11T19:00:00+03:00",
+    "comment": "Sizce koca koca devletlerin ve Wall Street devlerinin bu kadar basit bir sahtekârlığı yıllarca fark edememesi ihmal miydi yoksa açgözlülük mü? 👇",
+    "playlist": "Vurgun Dosyaları",
     "playlist_done": true
   }
 ]
