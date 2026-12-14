@@ -1634,28 +1634,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261212-0140_beyniniz-kim-oldugunuzu-bir-gunde-nasil-unutturur#short1",
-    "title": "2 Ay Boyunca Bambaşka Biri Olarak Yaşayan Adam",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "0W6wAsSWEHA",
-    "publish_at": "2026-12-13T12:00:00+03:00",
-    "comment": "Siz uyandığınızda tüm geçmişiniz silinseydi ilk ne yapardınız?\n\nHikâyenin tamamı burada 👉 https://youtu.be/AB5fumB-v5Q",
-    "long_video": "AB5fumB-v5Q",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
-    "folder": "20261212-0140_beyniniz-kim-oldugunuzu-bir-gunde-nasil-unutturur#short2",
-    "title": "Beyin Kim Olduğunuzu Bir Günde Nasıl Siler?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "kw2HtRPa52A",
-    "publish_at": "2026-12-13T21:00:00+03:00",
-    "comment": "Beyniniz geçmişinizi silseydi aynı insan olarak kalabilir miydiniz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/AB5fumB-v5Q",
-    "long_video": "AB5fumB-v5Q",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261211-0144_bir-kibritle-dunyayi-dolandiran-adam-ivar-kreuger#short1",
     "title": "Kasasından Sahte Milyonlar Çıkan Kibrit Kralı",
     "type": "short",
@@ -1713,6 +1691,30 @@
     "hedef": "yaklaşık 50 sn"
   },
   {
+    "folder": "20261212-0140_beyniniz-kim-oldugunuzu-bir-gunde-nasil-unutturur#short1",
+    "title": "2 Ay Boyunca Bambaşka Biri Olarak Yaşayan Adam",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "0W6wAsSWEHA",
+    "publish_at": "2026-12-13T12:00:00+03:00",
+    "comment": "Siz uyandığınızda tüm geçmişiniz silinseydi ilk ne yapardınız?\n\nHikâyenin tamamı burada 👉 https://youtu.be/AB5fumB-v5Q",
+    "long_video": "AB5fumB-v5Q",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261212-0140_beyniniz-kim-oldugunuzu-bir-gunde-nasil-unutturur#short2",
+    "title": "Beyin Kim Olduğunuzu Bir Günde Nasıl Siler?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "kw2HtRPa52A",
+    "publish_at": "2026-12-13T21:00:00+03:00",
+    "comment": "Beyniniz geçmişinizi silseydi aynı insan olarak kalabilir miydiniz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/AB5fumB-v5Q",
+    "long_video": "AB5fumB-v5Q",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
     "folder": "20261213-0039_her-gun-hareket-edersen-hucrelerine-ne-olur",
     "title": "Her Gün Hareket Edersen Hücrelerine Ne OLUR?",
     "status": "yüklendi",
@@ -1720,6 +1722,39 @@
     "publish_at": "2026-12-13T19:00:00+03:00",
     "comment": "Günde ortalama kaç saatini oturarak geçiriyorsun, vücudunun buna nasıl tepki verdiğini hissediyor musun? 👇",
     "playlist": "İnsan Vücudu ve Beynin Tuhaflıkları",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20261214-0016_kaza-mi-sabotaj-mi-uzmanlar-gercegi-nasil-cozuyor#short1",
+    "title": "Düşen Uçakların Kara Kutusu Neden Aniden Susar?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "IkdJsm5G4K0",
+    "publish_at": "2026-12-15T12:00:00+03:00",
+    "comment": "Sizce bir kazada en güvenilir delil kara kutu mudur?\n\nHikâyenin tamamı burada 👉 https://youtu.be/ETd13IlVfYQ",
+    "long_video": "ETd13IlVfYQ",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261214-0016_kaza-mi-sabotaj-mi-uzmanlar-gercegi-nasil-cozuyor#short2",
+    "title": "Uçak Enkazındaki Metal Neden Bir Gül Gibi Açar?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "w12tJsaBIaE",
+    "publish_at": "2026-12-15T21:00:00+03:00",
+    "comment": "Enkaz dedektiflerinin yöntemleri sizce de inanılmaz değil mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/ETd13IlVfYQ",
+    "long_video": "ETd13IlVfYQ",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261214-0016_kaza-mi-sabotaj-mi-uzmanlar-gercegi-nasil-cozuyor",
+    "title": "Kaza mı SABOTAJ mı? Uzmanlar Gerçeği Nasıl Çözüyor?",
+    "status": "yüklendi",
+    "video_id": "ETd13IlVfYQ",
+    "publish_at": "2026-12-14T19:00:00+03:00",
+    "comment": "Sizce bir uçak kazasını aydınlatmada en kritik kanıt kara kutu sesleri mi, yoksa metal parçalarındaki mikroskobik deformasyonlar mı? 👇",
+    "playlist": "Uzayın ve Bilimin Gizemleri",
     "playlist_done": true
   }
 ]
