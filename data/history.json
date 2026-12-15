@@ -1669,28 +1669,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261213-0039_her-gun-hareket-edersen-hucrelerine-ne-olur#short1",
-    "title": "Otururken Kemiklerinize Ne Oluyor?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "J5CYKaqZLL0",
-    "publish_at": "2026-12-14T12:00:00+03:00",
-    "comment": "Gün içinde ortalama kaç saatinizi oturarak geçiriyorsunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/pC_eBOQct1I",
-    "long_video": "pC_eBOQct1I",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
-    "folder": "20261213-0039_her-gun-hareket-edersen-hucrelerine-ne-olur#short2",
-    "title": "Tek Bir Egzersiz Hücre Yaşını Nasıl Geri Sarar?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "ED9X0baGFz0",
-    "publish_at": "2026-12-14T21:00:00+03:00",
-    "comment": "Günde 20 dakika hareket etmeye vakit ayırabiliyor musunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/pC_eBOQct1I",
-    "long_video": "pC_eBOQct1I",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261212-0140_beyniniz-kim-oldugunuzu-bir-gunde-nasil-unutturur#short1",
     "title": "2 Ay Boyunca Bambaşka Biri Olarak Yaşayan Adam",
     "type": "short",
@@ -1748,6 +1726,30 @@
     "hedef": "yaklaşık 50 sn"
   },
   {
+    "folder": "20261213-0039_her-gun-hareket-edersen-hucrelerine-ne-olur#short1",
+    "title": "Otururken Kemiklerinize Ne Oluyor?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "J5CYKaqZLL0",
+    "publish_at": "2026-12-14T12:00:00+03:00",
+    "comment": "Gün içinde ortalama kaç saatinizi oturarak geçiriyorsunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/pC_eBOQct1I",
+    "long_video": "pC_eBOQct1I",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261213-0039_her-gun-hareket-edersen-hucrelerine-ne-olur#short2",
+    "title": "Tek Bir Egzersiz Hücre Yaşını Nasıl Geri Sarar?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "ED9X0baGFz0",
+    "publish_at": "2026-12-14T21:00:00+03:00",
+    "comment": "Günde 20 dakika hareket etmeye vakit ayırabiliyor musunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/pC_eBOQct1I",
+    "long_video": "pC_eBOQct1I",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
     "folder": "20261214-0016_kaza-mi-sabotaj-mi-uzmanlar-gercegi-nasil-cozuyor",
     "title": "Kaza mı SABOTAJ mı? Uzmanlar Gerçeği Nasıl Çözüyor?",
     "status": "yüklendi",
@@ -1755,6 +1757,39 @@
     "publish_at": "2026-12-14T19:00:00+03:00",
     "comment": "Sizce bir uçak kazasını aydınlatmada en kritik kanıt kara kutu sesleri mi, yoksa metal parçalarındaki mikroskobik deformasyonlar mı? 👇",
     "playlist": "Uzayın ve Bilimin Gizemleri",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20261215-0524_beyniniz-uykuda-sizi-neden-kilitliyor#short1",
+    "title": "Uykuda Neden Kilitlenip Kalırsınız?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "BItq5NkmuJo",
+    "publish_at": "2026-12-16T12:00:00+03:00",
+    "comment": "Daha önce hiç karabasan veya uyku felci yaşadınız mı?\n\nHikâyenin tamamı burada 👉 https://youtu.be/YNxM1y8Ogdw",
+    "long_video": "YNxM1y8Ogdw",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261215-0524_beyniniz-uykuda-sizi-neden-kilitliyor#short2",
+    "title": "Rüyadayken Neden Yataktan Fırlamıyoruz?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "uZf66pb1h4g",
+    "publish_at": "2026-12-16T21:00:00+03:00",
+    "comment": "Hiç rüyanızın içinde rüyada olduğunuzu fark ettiniz mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/YNxM1y8Ogdw",
+    "long_video": "YNxM1y8Ogdw",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261215-0524_beyniniz-uykuda-sizi-neden-kilitliyor",
+    "title": "Beyniniz Uykuda Sizi Neden KİLİTLİYOR?",
+    "status": "yüklendi",
+    "video_id": "YNxM1y8Ogdw",
+    "publish_at": "2026-12-15T19:00:00+03:00",
+    "comment": "Sen daha önce hiç karabasan veya lüsid rüya deneyimi yaşadın mı? O an hissettiklerini anlatmayı unutma 👇",
+    "playlist": "İnsan Vücudu ve Beynin Tuhaflıkları",
     "playlist_done": true
   }
 ]
