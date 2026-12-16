@@ -1704,28 +1704,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261214-0016_kaza-mi-sabotaj-mi-uzmanlar-gercegi-nasil-cozuyor#short1",
-    "title": "Düşen Uçakların Kara Kutusu Neden Aniden Susar?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "IkdJsm5G4K0",
-    "publish_at": "2026-12-15T12:00:00+03:00",
-    "comment": "Sizce bir kazada en güvenilir delil kara kutu mudur?\n\nHikâyenin tamamı burada 👉 https://youtu.be/ETd13IlVfYQ",
-    "long_video": "ETd13IlVfYQ",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
-    "folder": "20261214-0016_kaza-mi-sabotaj-mi-uzmanlar-gercegi-nasil-cozuyor#short2",
-    "title": "Uçak Enkazındaki Metal Neden Bir Gül Gibi Açar?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "w12tJsaBIaE",
-    "publish_at": "2026-12-15T21:00:00+03:00",
-    "comment": "Enkaz dedektiflerinin yöntemleri sizce de inanılmaz değil mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/ETd13IlVfYQ",
-    "long_video": "ETd13IlVfYQ",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261213-0039_her-gun-hareket-edersen-hucrelerine-ne-olur#short1",
     "title": "Otururken Kemiklerinize Ne Oluyor?",
     "type": "short",
@@ -1783,12 +1761,69 @@
     "hedef": "yaklaşık 50 sn"
   },
   {
+    "folder": "20261214-0016_kaza-mi-sabotaj-mi-uzmanlar-gercegi-nasil-cozuyor#short1",
+    "title": "Düşen Uçakların Kara Kutusu Neden Aniden Susar?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "IkdJsm5G4K0",
+    "publish_at": "2026-12-15T12:00:00+03:00",
+    "comment": "Sizce bir kazada en güvenilir delil kara kutu mudur?\n\nHikâyenin tamamı burada 👉 https://youtu.be/ETd13IlVfYQ",
+    "long_video": "ETd13IlVfYQ",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261214-0016_kaza-mi-sabotaj-mi-uzmanlar-gercegi-nasil-cozuyor#short2",
+    "title": "Uçak Enkazındaki Metal Neden Bir Gül Gibi Açar?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "w12tJsaBIaE",
+    "publish_at": "2026-12-15T21:00:00+03:00",
+    "comment": "Enkaz dedektiflerinin yöntemleri sizce de inanılmaz değil mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/ETd13IlVfYQ",
+    "long_video": "ETd13IlVfYQ",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
     "folder": "20261215-0524_beyniniz-uykuda-sizi-neden-kilitliyor",
     "title": "Beyniniz Uykuda Sizi Neden KİLİTLİYOR?",
     "status": "yüklendi",
     "video_id": "YNxM1y8Ogdw",
     "publish_at": "2026-12-15T19:00:00+03:00",
     "comment": "Sen daha önce hiç karabasan veya lüsid rüya deneyimi yaşadın mı? O an hissettiklerini anlatmayı unutma 👇",
+    "playlist": "İnsan Vücudu ve Beynin Tuhaflıkları",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20261216-0351_son-sigarayi-sondurunce-vucudunuzda-neler-baslar#short1",
+    "title": "Sigarayı Bırakınca Neden Şiddetli Öksürük Başlar?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "RSAmANTagBY",
+    "publish_at": "2026-12-17T12:00:00+03:00",
+    "comment": "Sigarayı bıraktıktan sonra sizde de bu garip öksürük nöbeti yaşandı mı?\n\nHikâyenin tamamı burada 👉 https://youtu.be/i3WDU-DZcAE",
+    "long_video": "i3WDU-DZcAE",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261216-0351_son-sigarayi-sondurunce-vucudunuzda-neler-baslar#short2",
+    "title": "Son Sigaradan 20 Dakika Sonra Vücutta Ne Değişir?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "EtQ5ir8VEys",
+    "publish_at": "2026-12-17T21:00:00+03:00",
+    "comment": "Sizce vücudun kendini sıfırlama gücü gerçekten bu kadar hızlı olabilir mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/i3WDU-DZcAE",
+    "long_video": "i3WDU-DZcAE",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261216-0351_son-sigarayi-sondurunce-vucudunuzda-neler-baslar",
+    "title": "Son Sigarayı Söndürünce Vücudunuzda NELER Başlar?",
+    "status": "yüklendi",
+    "video_id": "i3WDU-DZcAE",
+    "publish_at": "2026-12-16T19:00:00+03:00",
+    "comment": "Sizce vücudun bu onarım sürecinde geri dönüşü en zor olan organ hangisi? Yorumlarda buluşalım 👇",
     "playlist": "İnsan Vücudu ve Beynin Tuhaflıkları",
     "playlist_done": true
   }
