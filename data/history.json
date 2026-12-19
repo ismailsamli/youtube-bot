@@ -1809,17 +1809,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261217-0842_ay-a-milyarlarca-ton-hava-tasisak-ne-olurdu#short2",
-    "title": "Ay'a Hava Taşısak Kaç Yıl Kalır?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "Qzh0Uj79BmQ",
-    "publish_at": "2026-12-18T21:00:00+03:00",
-    "comment": "Sizce gelecekte Ay'da açık hava yerine yeraltı şehirlerinde mi yaşayacağız?\n\nHikâyenin tamamı burada 👉 https://youtu.be/n-1DS5JKWv0",
-    "long_video": "n-1DS5JKWv0",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261216-0351_son-sigarayi-sondurunce-vucudunuzda-neler-baslar#short1",
     "title": "Sigarayı Bırakınca Neden Şiddetli Öksürük Başlar?",
     "type": "short",
@@ -1877,16 +1866,6 @@
     "hedef": "yaklaşık 50 sn"
   },
   {
-    "folder": "20261218-0851_1-9-milyar-euro-nasil-hayalet-cikti-buyuk-vurgun",
-    "title": "1,9 Milyar Euro Nasıl HAYALET Çıktı? (Büyük Vurgun)",
-    "status": "yüklendi",
-    "video_id": "N1l2AjfSGXE",
-    "publish_at": "2026-12-18T19:00:00+03:00",
-    "comment": "Sizce böylesine devasa bir şirketin sahte banka belgeleriyle tüm Avrupa'yı yıllarca kandırabilmiş olması denetim eksikliği mi yoksa kasıtlı bir göz yumma mı? 👇",
-    "playlist": "Vurgun Dosyaları",
-    "playlist_done": true
-  },
-  {
     "folder": "20261217-0842_ay-a-milyarlarca-ton-hava-tasisak-ne-olurdu#short1",
     "title": "Ay'a Bir Okyanus Su Döksek Ne Olur?",
     "type": "short",
@@ -1896,6 +1875,29 @@
     "comment": "Ay'da suyun aynı anda hem kaynayıp hem donabileceğini biliyor muydunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/n-1DS5JKWv0",
     "long_video": "n-1DS5JKWv0",
     "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261217-0842_ay-a-milyarlarca-ton-hava-tasisak-ne-olurdu#short2",
+    "title": "Ay'a Hava Taşısak Kaç Yıl Kalır?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "Qzh0Uj79BmQ",
+    "publish_at": "2026-12-18T21:00:00+03:00",
+    "comment": "Sizce gelecekte Ay'da açık hava yerine yeraltı şehirlerinde mi yaşayacağız?\n\nHikâyenin tamamı burada 👉 https://youtu.be/n-1DS5JKWv0",
+    "long_video": "n-1DS5JKWv0",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261218-0851_1-9-milyar-euro-nasil-hayalet-cikti-buyuk-vurgun",
+    "title": "1,9 Milyar Euro Nasıl HAYALET Çıktı? (Büyük Vurgun)",
+    "status": "yüklendi",
+    "video_id": "N1l2AjfSGXE",
+    "publish_at": "2026-12-18T19:00:00+03:00",
+    "comment": "Sizce böylesine devasa bir şirketin sahte banka belgeleriyle tüm Avrupa'yı yıllarca kandırabilmiş olması denetim eksikliği mi yoksa kasıtlı bir göz yumma mı? 👇",
+    "playlist": "Vurgun Dosyaları",
+    "playlist_done": true,
     "comment_done": true
   }
 ]
