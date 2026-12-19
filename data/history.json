@@ -1844,17 +1844,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261218-0851_1-9-milyar-euro-nasil-hayalet-cikti-buyuk-vurgun#short1",
-    "title": "Alman Finans Devinin Gizemli Firarisi: Jan Marsalek",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "FZihEf0fkFg",
-    "publish_at": "2026-12-19T12:00:00+03:00",
-    "comment": "Sizce Jan Marsalek gibi bir firari yıllarca nasıl yakalanmadan saklanabiliyor?\n\nHikâyenin tamamı burada 👉 https://youtu.be/N1l2AjfSGXE",
-    "long_video": "N1l2AjfSGXE",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261218-0851_1-9-milyar-euro-nasil-hayalet-cikti-buyuk-vurgun#short2",
     "title": "1,9 Milyar Euroluk Hayalet Para Skandalı",
     "type": "short",
@@ -1899,5 +1888,49 @@
     "playlist": "Vurgun Dosyaları",
     "playlist_done": true,
     "comment_done": true
+  },
+  {
+    "folder": "20261218-0851_1-9-milyar-euro-nasil-hayalet-cikti-buyuk-vurgun#short1",
+    "title": "Alman Finans Devinin Gizemli Firarisi: Jan Marsalek",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "FZihEf0fkFg",
+    "publish_at": "2026-12-19T12:00:00+03:00",
+    "comment": "Sizce Jan Marsalek gibi bir firari yıllarca nasıl yakalanmadan saklanabiliyor?\n\nHikâyenin tamamı burada 👉 https://youtu.be/N1l2AjfSGXE",
+    "long_video": "N1l2AjfSGXE",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261219-1419_dunya-isinirken-turkiye-nasil-donacak-okyanus-alar#short1",
+    "title": "Türkiye Küresel Isınmanın Ortasında Nasıl Donabilir?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "2ZnCYHWBCPE",
+    "publish_at": "2026-12-21T12:00:00+03:00",
+    "comment": "Küresel ısınmanın kışları daha sert yapabileceğini daha önce duymuş muydunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/mm0eR80ZFsE",
+    "long_video": "mm0eR80ZFsE",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261219-1419_dunya-isinirken-turkiye-nasil-donacak-okyanus-alar#short2",
+    "title": "Okyanusun Ortasındaki Soğuk Lekenin Büyük Sırrı",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "OZN2zRmGDSI",
+    "publish_at": "2026-12-21T21:00:00+03:00",
+    "comment": "Sizce bu kritik okyanus akıntısı durursa iklimi geri döndürmek mümkün mü?\n\nHikâyenin tamamı burada 👉 https://youtu.be/mm0eR80ZFsE",
+    "long_video": "mm0eR80ZFsE",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261219-1419_dunya-isinirken-turkiye-nasil-donacak-okyanus-alar",
+    "title": "Dünya Isınırken Türkiye Nasıl DONACAK? Okyanus Alarmı",
+    "status": "yüklendi",
+    "video_id": "mm0eR80ZFsE",
+    "publish_at": "2026-12-20T19:00:00+03:00",
+    "comment": "Sence kışların gitgide daha kurak ve dengesiz geçmesi bu büyük değişimin ilk habercisi olabilir mi? 👇",
+    "playlist": "Doğanın Gücü: Afetler ve Canlılar",
+    "playlist_done": true
   }
 ]
