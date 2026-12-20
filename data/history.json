@@ -1844,17 +1844,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261218-0851_1-9-milyar-euro-nasil-hayalet-cikti-buyuk-vurgun#short2",
-    "title": "1,9 Milyar Euroluk Hayalet Para Skandalı",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "P6iBRF8DFEM",
-    "publish_at": "2026-12-19T21:00:00+03:00",
-    "comment": "Sizce denetim kurumları bu kadar büyük bir yalanı neden yıllarca fark edemedi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/N1l2AjfSGXE",
-    "long_video": "N1l2AjfSGXE",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261217-0842_ay-a-milyarlarca-ton-hava-tasisak-ne-olurdu#short1",
     "title": "Ay'a Bir Okyanus Su Döksek Ne Olur?",
     "type": "short",
@@ -1931,6 +1920,50 @@
     "publish_at": "2026-12-20T19:00:00+03:00",
     "comment": "Sence kışların gitgide daha kurak ve dengesiz geçmesi bu büyük değişimin ilk habercisi olabilir mi? 👇",
     "playlist": "Doğanın Gücü: Afetler ve Canlılar",
+    "playlist_done": true
+  },
+  {
+    "folder": "20261218-0851_1-9-milyar-euro-nasil-hayalet-cikti-buyuk-vurgun#short2",
+    "title": "1,9 Milyar Euroluk Hayalet Para Skandalı",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "P6iBRF8DFEM",
+    "publish_at": "2026-12-19T21:00:00+03:00",
+    "comment": "Sizce denetim kurumları bu kadar büyük bir yalanı neden yıllarca fark edemedi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/N1l2AjfSGXE",
+    "long_video": "N1l2AjfSGXE",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261220-0831_dunyayi-felakete-surukleyen-tek-bir-yazilim-hatasi#short1",
+    "title": "50 Milyon İnsanı Karanlığa Gömen Yazılım Hatası",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "6i0bM76vB5Q",
+    "publish_at": "2026-12-22T12:00:00+03:00",
+    "comment": "Sizce kritik altyapılarda bilgisayarlara bu kadar güvenmeli miyiz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/fpyygLeOk14",
+    "long_video": "fpyygLeOk14",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261220-0831_dunyayi-felakete-surukleyen-tek-bir-yazilim-hatasi#short2",
+    "title": "0.34 Saniyelik Hatanın Yol Açtığı Askeri Facia",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "Y-u8WGM8ZAM",
+    "publish_at": "2026-12-22T21:00:00+03:00",
+    "comment": "Milisaniyelik bir hatanın can alması sizce de ürkütücü değil mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/fpyygLeOk14",
+    "long_video": "fpyygLeOk14",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261220-0831_dunyayi-felakete-surukleyen-tek-bir-yazilim-hatasi",
+    "title": "Dünyayı Felakete Sürükleyen Tek Bir YAZILIM Hatası",
+    "status": "yüklendi",
+    "video_id": "fpyygLeOk14",
+    "publish_at": "2026-12-21T19:00:00+03:00",
+    "comment": "Sizce gelecekte yapay zekanın yazdığı bir kod yüzünden tarihin en büyük sistem çöküşünü yaşayabilir miyiz? Yorumlarda tartışalım! 👇",
+    "playlist": "Uzayın ve Bilimin Gizemleri",
     "playlist_done": true
   }
 ]
