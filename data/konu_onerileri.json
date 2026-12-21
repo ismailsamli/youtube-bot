@@ -1,16 +1,126 @@
 {
-  "guncelleme": "2026-12-14",
+  "guncelleme": "2026-12-21",
   "oneriler": [
     {
-      "konu": "İnsan beyninin rüya görürken geçtiği katmanlar, REM uykusunun biyolojisi ve lüsid rüya mekanizması.",
-      "aci": "Karabasan olarak bilinen uyku felcinin Türk halk kültüründeki kökeni ile beyin sapının kasları kilitleme mekanizması arasındaki bilimsel bağlantıyı açıklamak.",
+      "konu": "Rüya evreleri, lüsid rüya ve beynin gece inşa ettiği sanal gerçeklik mimarisi",
+      "aci": "REM uykusunun derinliklerinde beynin zaman algısını nasıl büktüğünü ve Türkiye'de son yıllarda popülerleşen bilinçli rüya görme tekniklerinin nörolojik sınırlarını inceliyoruz.",
       "kaynak_baslik": "EVERY LEVEL OF DREAMING",
-      "neden": "Rüyalar ve bilinçaltı evrensel bir merak konusudur; mistik zannedilen deneyimlerin somut nörolojik açıklamaları Türk izleyicisinde yüksek etkileşim alır.",
-      "izlenme": 4846690,
-      "kat": 21.6,
+      "neden": "Rüyalar ve bilinçaltı mekanizmaları her yaş grubunda organik merak uyandıran, tıklama potansiyeli çok yüksek evrensel bir temadır.",
+      "izlenme": 5212217,
+      "kat": 24.0,
       "kaynak": "Fue130RyEfo",
-      "kullanildi": true,
-      "tarih": "2026-12-14"
+      "kullanildi": false,
+      "tarih": "2026-12-21"
+    },
+    {
+      "konu": "Okyanus tabanındaki leş düşüşleri (food fall) ve abisal bölgedeki sıra dışı leşçil ekosistemler",
+      "aci": "Bilim insanlarının devasa hayvan leşlerini derin deniz tabanına indirerek görüntülediği gizemli canlıları ele alırken, Karadeniz'in oksijensiz dip yapısıyla okyanus tabanları arasındaki zıtlığı kıyaslıyoruz.",
+      "kaynak_baslik": "Scientists Sunk a Cow To Find This Rare Deep-Sea Predator",
+      "neden": "Derin deniz gizemleri ve bilimsel deneylerin şaşırtıcı sonuçları izleyicide güçlü bir keşif hissi uyandırır.",
+      "izlenme": 4387582,
+      "kat": 17.5,
+      "kaynak": "N6UPb63cTwU",
+      "kullanildi": false,
+      "tarih": "2026-12-21"
+    },
+    {
+      "konu": "Buzul gölü patlamaları (GLOF) ve dağ eteklerindeki ani vadi taşkınlarının jeolojisi",
+      "aci": "Himalayalar'da vadileri haritadan silen buzul patlaması mekanizmasını anlatıp Kaçkarlar ve Ağrı Dağı'ndaki eriyen buzul kalıntılarının benzer riskler taşıyıp taşımadığını değerlendiriyoruz.",
+      "kaynak_baslik": "Nepal's 2026 Disaster Explained: The Glacier That Wiped Out a Valley",
+      "neden": "Doğal felaketlerin jeolojik mekanizmasını adım adım açıklayan görsel anlatımlar yüksek izlenme ve tam izlenme oranı yakalar.",
+      "izlenme": null,
+      "kat": null,
+      "kaynak": null,
+      "kullanildi": false,
+      "tarih": "2026-12-21"
+    },
+    {
+      "konu": "Antarktika buz tabakasının altındaki saklı tatlı su gölleri, nehir ağları ve kıtanın yeşil geçmişi",
+      "aci": "Kilometrelerce kalınlıktaki buzun altında milyonlarca yıldır izole kalan Vostok Gölü benzeri yapıları, Türk Antarktika Kutup Seferleri'nin araştırdığı jeolojik veriler ışığında irdeliyoruz.",
+      "kaynak_baslik": "WHAT'S ANTARCTICA HIDING? | Telugu Mystery Video | Miss Mysterious",
+      "neden": "Antarktika ile ilgili bilimsel keşifler, coğrafi gizem meraklısı Türk izleyicinin ilgisini hızla çeker.",
+      "izlenme": null,
+      "kat": null,
+      "kaynak": null,
+      "kullanildi": false,
+      "tarih": "2026-12-21"
+    },
+    {
+      "konu": "Açık denizde hissedilmeyen tsunamilerin sığ sulara ulaştığında devasa bir duvara dönüşme fiziği",
+      "aci": "Dalga boyunun sıkışması prensibini incelerken, 1509 ve 1894 İstanbul depremlerinde Marmara Denizi kıyılarında belgelenen tarihi tsunamilerle doğrudan bağlantı kuruyoruz.",
+      "kaynak_baslik": "సునామీ ఎలా వస్తుంది? 🌊 | Tsunami Science Explained in Telugu | 2004 Indian Ocean Tsunami",
+      "neden": "Türkiye'de deprem bilinci çok yüksek olduğundan, tsunaminin kıyılardaki hidrodinamik mekanizması yoğun merak konusudur.",
+      "izlenme": 2162119,
+      "kat": 7.9,
+      "kaynak": "ynCbo8BPw7A",
+      "kullanildi": false,
+      "tarih": "2026-12-21"
+    },
+    {
+      "konu": "Homo sapiens'ten yüz binlerce yıl önce yaşamış hominin türlerinin inşa ettiği ilkel ahşap yapılar",
+      "aci": "Zambiya'da bulunan yarım milyon yıllık ahşap yapı izlerini anlatıp mimarlık tarihini Göbeklitepe'nin bile yüz binlerce yıl öncesine çeken paleoantropolojik bulguları karşılaştırıyoruz.",
+      "kaynak_baslik": "Someone Was Building Before Our Species Existed",
+      "neden": "İnsanlık tarihinin kökenlerini sorgulatan arkeolojik ezber bozan keşifler izleyicide büyük hayret uyandırır.",
+      "izlenme": 1050930,
+      "kat": 4.0,
+      "kaynak": "KmmyBiTild4",
+      "kullanildi": false,
+      "tarih": "2026-12-21"
+    },
+    {
+      "konu": "Kadim anıtların altındaki gizli nekropoller ve yeraltı katmanlarının arkeolojik sırları",
+      "aci": "Vatikan altındaki antik Roma nekropolünü incelerken, İstanbul'un altındaki dehlizler ve Sultanahmet çevresindeki henüz tam kazılmamış Bizans katmanlarıyla paralellik kuruyoruz.",
+      "kaynak_baslik": "THE HIDDEN TEMPLE BENEATH VATICAN CITY",
+      "neden": "Şehirlerin ve devasa yapıların altındaki gizli tüneller ile nekropoller her zaman yüksek izlenme çeken bir temadır.",
+      "izlenme": 1698262,
+      "kat": 3.2,
+      "kaynak": "FrB4KpeoiB8",
+      "kullanildi": false,
+      "tarih": "2026-12-21"
+    },
+    {
+      "konu": "Bir nükleer patlamanın ilk mikrosaniyelerinde maddenin atomik düzeyde uğradığı fiziksel dönüşüm",
+      "aci": "Patlama merkezinde ortaya çıkan milyonlarca derecelik ısının metalleri, betonları ve gölgeleri saniyenin binde birinde nasıl buharlaştırdığını popüler bilim simülasyonlarıyla açıklıyoruz.",
+      "kaynak_baslik": "What Happens to You 6ft from an Exploding Atomic Bomb?",
+      "neden": "Uç fizik olaylarının ve ekstrem enerjilerin madde üzerindeki etkisini anlatan simülasyon temelli videolar viral potansiyeli taşır.",
+      "izlenme": 2897170,
+      "kat": 3.1,
+      "kaynak": "Q77sBy-RmbI",
+      "kullanildi": false,
+      "tarih": "2026-12-21"
+    },
+    {
+      "konu": "Okyanusların 6 bin metreden daha derin hadal çukurlarındaki aşırı basınç adaptasyonları",
+      "aci": "Santimetrekareye binen tonlarca basınca rağmen hücre zarları parçalanmayan piezo-canlıların biyolojisini ele alarak uzayda yaşam arayışıyla bağlantısını kuruyoruz.",
+      "kaynak_baslik": "Creepiest Deep Sea Monsters Explained in 8 Minutes",
+      "neden": "Dünyadaki en yabancı ortam olan derin deniz çukurları ve canavarsı biyolojik yapılar görsel olarak çok güçlüdür.",
+      "izlenme": 1879795,
+      "kat": 3.6,
+      "kaynak": "z6Aw3vlHe2Y",
+      "kullanildi": false,
+      "tarih": "2026-12-21"
+    },
+    {
+      "konu": "Turing durma problemi ve modern bilgisayarların asla çözemeyeceği matematiksel sınırlar",
+      "aci": "Yapay zeka ve hesaplama gücünün sınırlarını, bilgisayar biliminin temeli olan 'çözülemez problemler' üzerinden günlük algoritmaların çöküş senaryolarıyla açıklıyoruz.",
+      "kaynak_baslik": "If You're in Computer Science, Watch This Now",
+      "neden": "Teknolojinin arka planındaki zihin açıcı felsefi ve matematiksel sınırları öğrenmek teknoloji meraklısı kitleyi çok çeker.",
+      "izlenme": null,
+      "kat": null,
+      "kaynak": null,
+      "kullanildi": false,
+      "tarih": "2026-12-21"
+    },
+    {
+      "konu": "Yeraltı madenlerinde su ceplerinin ani patlaması ve hidrostatik basınç facialarının jeolojisi",
+      "aci": "Terk edilmiş maden galerilerinde biriken devasa su kütlelerinin komşu galerileri saniyeler içinde suyla doldurma dinamiğini, Türkiye'deki kömür havzalarının hidrojeolojik yapısıyla ele alıyoruz.",
+      "kaynak_baslik": "चासनाला खदान हादसा 1975 | Chasnala Mine Disaster | भारत की भयानक Mine Tragedy",
+      "neden": "Yeraltı dinamikleri ve su baskınlarının fiziksel nedenleri, hem dramatik hem de bilimsel derinliği yüksek bir anlatı sunar.",
+      "izlenme": 871548,
+      "kat": 12.8,
+      "kaynak": "mjEQyO-co1A",
+      "kullanildi": false,
+      "tarih": "2026-12-21"
     },
     {
       "konu": "Biyologların derin deniz tabanına bıraktığı leşlerin etrafında beliren bilinmeyen canlılar ve dip ekosistemi.",
@@ -46,39 +156,6 @@
       "tarih": "2026-12-14"
     },
     {
-      "konu": "Son sigara içildikten sonraki 20. dakikadan 10. yıla kadar vücudun organ organ kendini onarma kronolojisi.",
-      "aci": "Türkiye'nin yüksek tütün tüketim oranına atıfta bulunarak, bırakıldığı andan itibaren akciğer sillerinin ve damar yapısının takvim bazında nasıl temizlendiğini bilimsel verilerle aktarmak.",
-      "kaynak_baslik": "SİGARAYI BIRAKINCA VÜCUDUNUZDA NELER DEĞİŞİR?",
-      "neden": "Doğrudan izleyicinin kendi bedenine ve çevresine dokunan, biyolojik yenilenmeyi saat saat anlatan içerikler yüksek paylaşım alır.",
-      "izlenme": 2422353,
-      "kat": 5.8,
-      "kaynak": "7CVMBTq7h9g",
-      "kullanildi": true,
-      "tarih": "2026-12-14"
-    },
-    {
-      "konu": "Ay'a yapay olarak su ve hava taşınırsa ne olacağı; yerçekimi ve manyetik alan yokluğunun terraforming fiziğindeki sınırları.",
-      "aci": "Dünya'nın atmosferik dengesini Ay ile kıyaslayarak, Ay'ın kaçış hızının gaz moleküllerini tutmaya neden yetmediğini basit fizik modelleriyle göstermek.",
-      "kaynak_baslik": "What If We Gave The Moon Air And Water",
-      "neden": "'Ya öyle olsaydı?' tarzı bilimsel düşünce deneyleri uzay meraklısı genç izleyicilerde yoğun ilgi uyandırır.",
-      "izlenme": 247871,
-      "kat": 5.8,
-      "kaynak": "ikirO9gdFgE",
-      "kullanildi": true,
-      "tarih": "2026-12-14"
-    },
-    {
-      "konu": "Bir nükleer patlamanın ilk mikro saniyesinde meydana gelen radyasyon, şok dalgası ve aşırı ısının maddeyi atomik boyutta parçalama süreci.",
-      "aci": "Hiroşima ve modern termonükleer test verilerini kullanarak, patlama merkezindeki beton ve demirin bile anında buharlaşmasını jeofiziksel ölçekle açıklamak.",
-      "kaynak_baslik": "What Happens to You 6ft from an Exploding Atomic Bomb?",
-      "neden": "Fiziksel felaket simülasyonları ve mikro saniyede gerçekleşen doğaüstü enerji dönüşümleri izleyicinin adrenalin ve merak duygusunu tetikler.",
-      "izlenme": 2867741,
-      "kat": 3.0,
-      "kaynak": "Q77sBy-RmbI",
-      "kullanildi": true,
-      "tarih": "2026-12-14"
-    },
-    {
       "konu": "Okyanusların 6 bin metreden daha derin Hadal Çukurlarında yaşayan ve basınç altında ezilmeyen canlıların evrimi.",
       "aci": "Okyanus çukurlarındaki 1000 atmosferlik basıncın insan hücresine yapacağı etkiyi, bu bölgedeki canlıların piezo-proteinleri ve hücre zarı esneklikleriyle karşılaştırmak.",
       "kaynak_baslik": "Creepiest Deep Sea Monsters Explained in 8 Minutes",
@@ -87,39 +164,6 @@
       "kat": 3.6,
       "kaynak": "z6Aw3vlHe2Y",
       "kullanildi": false,
-      "tarih": "2026-12-14"
-    },
-    {
-      "konu": "Atlas Okyanusu'ndaki dev akıntı sistemi AMOC'un yavaşlaması ve bunun küresel iklimi dondurma riski.",
-      "aci": "Pasifik'teki dalgalanmalardan farklı olarak, Atlantik akıntısının durmasının Akdeniz kuşağı ve Türkiye'deki kış mevsimlerini nasıl sertleştireceğini bilimsel simülasyonlarla göstermek.",
-      "kaynak_baslik": "আটলান্টিক মহাসাগর: পৃথিবীর সবচেয়ে বিস্ময়কর মহাসাগরের গল্প | Atlantic Ocean | Bangla Documentary",
-      "neden": "Geleceğe dair somut iklim senaryoları ve dev akıntıların çöküş riski, felaket bilimini merak eden kitlede yüksek izlenme üretir.",
-      "izlenme": 706838,
-      "kat": 4.6,
-      "kaynak": "06iVVJOE49I",
-      "kullanildi": true,
-      "tarih": "2026-12-14"
-    },
-    {
-      "konu": "Tarihi roket kazalarına, elektrik kesintilerine ve sistem kilitlenmelerine yol açan en kritik basit yazılım hataları.",
-      "aci": "Tek bir eksik parantez veya ondalık hatasının (Mariner 1 faciası gibi) sebep olduğu yıkımları, günümüzün yapay zeka kodlama bağımlılığıyla bağdaştırmak.",
-      "kaynak_baslik": "If You're in Computer Science, Watch This Now",
-      "neden": "Teknolojinin arkasındaki görünmez kırılganlık ve insan kaynaklı minik kod hatalarının devasa sonuçları teknoloji meraklılarını cezbeder.",
-      "izlenme": null,
-      "kat": null,
-      "kaynak": null,
-      "kullanildi": true,
-      "tarih": "2026-12-14"
-    },
-    {
-      "konu": "Antik metinlerdeki efsanelerin arkasında yatan doğrulanmış jeolojik felaketler (Karadeniz Tufanı ve Santorini patlaması).",
-      "aci": "Akdeniz ve Karadeniz jeolojisini inceleyen denizaltı araştırmalarının, binlerce yıllık tufan anlatılarının gerçek su baskını kanıtlarıyla nasıl örtüştüğünü ortaya koymak.",
-      "kaynak_baslik": "UNSOLVED Bible Mysteries Explained",
-      "neden": "Mitlerin arkasındaki somut jeolojik ve arkeolojik gerçekler, tarih ve doğa meraklısı Türk izleyicinin en sevdiği temalardandır.",
-      "izlenme": 1993360,
-      "kat": 6.9,
-      "kaynak": "wpUFB3UMNgw",
-      "kullanildi": true,
       "tarih": "2026-12-14"
     },
     {
@@ -286,50 +330,6 @@
       "kaynak": "z6Aw3vlHe2Y",
       "kullanildi": false,
       "tarih": "2026-11-23"
-    },
-    {
-      "konu": "İnsan beyninin korku hikayelerine ve şehir efsanelerine olan evrimsel yatkınlığı ve korku psikolojisi.",
-      "aci": "Anadolu korku kültüründeki efsanelerin ve mahalle hikayelerinin insan beyninde uyandırdığı nörolojik tepkileri incelemek.",
-      "kaynak_baslik": "The History of Scary Stories To Tell in the Dark: Banned & Beloved",
-      "neden": "Korku olgusunun arkasındaki bilimsel ve psikolojik nedenler izleyicinin her zaman ilgisini çeker.",
-      "izlenme": null,
-      "kat": null,
-      "kaynak": null,
-      "kullanildi": false,
-      "tarih": "2026-11-23"
-    },
-    {
-      "konu": "Dünyanın En Derin ve Gizemli Su Kütlesi: Baykal Gölü",
-      "aci": "Dünyadaki sıvı tatlı suyun beşte birini barındıran 1600 metrelik bu dev yarık gölün izole ekosistemini Van Gölü'nün mikrobiyalitleri ve endemik su altı yaşamıyla kıyaslayarak incelemek.",
-      "kaynak_baslik": "Lake Baikal: What They Found in the Deepest Lake on Earth",
-      "neden": "Uç coğrafyalar, dev su kütleleri ve derinlik korkusu (talasofobi) izleyicide güçlü bir keşif duygusu tetikler.",
-      "izlenme": 372118,
-      "kat": 3.0,
-      "kaynak": "qC9wn-d1WNo",
-      "kullanildi": false,
-      "tarih": "2026-11-16"
-    },
-    {
-      "konu": "Güneşsiz Uçurumlarda Devleşen Canlılar: Derin Deniz Gigantizmi",
-      "aci": "Akdeniz gibi sıcak ve dar denizlerin aksine okyanusun kilometrelerce altındaki zifiri karanlık ve yüksek basınçta canlıların minyatürleşmek yerine neden devasa boyutlara ulaştığının biyolojik açıklaması.",
-      "kaynak_baslik": "Deep Sea Giants Are Everywhere. We've Been Searching Wrong",
-      "neden": "Derin deniz yaratıkları görsel olarak büyüleyicidir; doğanın akılalmaz adaptasyonları her yaş grubunda organik merak uyandırır.",
-      "izlenme": null,
-      "kat": null,
-      "kaynak": null,
-      "kullanildi": false,
-      "tarih": "2026-11-16"
-    },
-    {
-      "konu": "Mikro Mimikler ve Yalan Söylerken İstemsiz Çalışan Yüz Kasları",
-      "aci": "Kültürel el-kol hareketlerinin ötesinde, beynin duyguyu bastırmaya çalışırken saliseler içinde yüz kaslarına gönderdiği evrensel mikro ifadelerin bilimsel tespiti.",
-      "kaynak_baslik": "How to Read People Like a Pro (Psychology Explend)",
-      "neden": "İnsan ilişkilerinde güven ve yalan tespiti psikolojisi, pratik hayata dokunduğu için tıklama ve izlenme süresini doğrudan artıran bir başlıktır.",
-      "izlenme": 150025,
-      "kat": 3.5,
-      "kaynak": "4SWDPqWKFxc",
-      "kullanildi": false,
-      "tarih": "2026-11-16"
     }
   ]
 }
