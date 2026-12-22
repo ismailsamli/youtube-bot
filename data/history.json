@@ -1903,17 +1903,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261220-0831_dunyayi-felakete-surukleyen-tek-bir-yazilim-hatasi#short1",
-    "title": "50 Milyon İnsanı Karanlığa Gömen Yazılım Hatası",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "6i0bM76vB5Q",
-    "publish_at": "2026-12-22T12:00:00+03:00",
-    "comment": "Sizce kritik altyapılarda bilgisayarlara bu kadar güvenmeli miyiz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/fpyygLeOk14",
-    "long_video": "fpyygLeOk14",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261220-0831_dunyayi-felakete-surukleyen-tek-bir-yazilim-hatasi#short2",
     "title": "0.34 Saniyelik Hatanın Yol Açtığı Askeri Facia",
     "type": "short",
@@ -2001,5 +1990,22 @@
     "playlist": "Uzayın ve Bilimin Gizemleri",
     "playlist_done": true,
     "comment_done": true
+  },
+  {
+    "folder": "20261220-0831_dunyayi-felakete-surukleyen-tek-bir-yazilim-hatasi#short1",
+    "title": "50 Milyon İnsanı Karanlığa Gömen Yazılım Hatası",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "6i0bM76vB5Q",
+    "publish_at": "2026-12-22T12:00:00+03:00",
+    "comment": "Sizce kritik altyapılarda bilgisayarlara bu kadar güvenmeli miyiz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/fpyygLeOk14",
+    "long_video": "fpyygLeOk14",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261222-1635_okyanusun-4000-metre-dibine-dusen-devler-nereye-ka",
+    "title": "Okyanusun 4000 Metre Dibine Düşen Devler Nereye Kayboluyor?",
+    "status": "üretiliyor"
   }
 ]
