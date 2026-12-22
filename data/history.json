@@ -1891,17 +1891,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261219-1419_dunya-isinirken-turkiye-nasil-donacak-okyanus-alar#short2",
-    "title": "Okyanusun Ortasındaki Soğuk Lekenin Büyük Sırrı",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "OZN2zRmGDSI",
-    "publish_at": "2026-12-21T21:00:00+03:00",
-    "comment": "Sizce bu kritik okyanus akıntısı durursa iklimi geri döndürmek mümkün mü?\n\nHikâyenin tamamı burada 👉 https://youtu.be/mm0eR80ZFsE",
-    "long_video": "mm0eR80ZFsE",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261218-0851_1-9-milyar-euro-nasil-hayalet-cikti-buyuk-vurgun#short2",
     "title": "1,9 Milyar Euroluk Hayalet Para Skandalı",
     "type": "short",
@@ -1934,16 +1923,6 @@
     "comment": "Milisaniyelik bir hatanın can alması sizce de ürkütücü değil mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/fpyygLeOk14",
     "long_video": "fpyygLeOk14",
     "hedef": "yaklaşık 50 sn"
-  },
-  {
-    "folder": "20261220-0831_dunyayi-felakete-surukleyen-tek-bir-yazilim-hatasi",
-    "title": "Dünyayı Felakete Sürükleyen Tek Bir YAZILIM Hatası",
-    "status": "yüklendi",
-    "video_id": "fpyygLeOk14",
-    "publish_at": "2026-12-21T19:00:00+03:00",
-    "comment": "Sizce gelecekte yapay zekanın yazdığı bir kod yüzünden tarihin en büyük sistem çöküşünü yaşayabilir miyiz? Yorumlarda tartışalım! 👇",
-    "playlist": "Uzayın ve Bilimin Gizemleri",
-    "playlist_done": true
   },
   {
     "folder": "20261219-1419_dunya-isinirken-turkiye-nasil-donacak-okyanus-alar",
@@ -1998,6 +1977,29 @@
     "comment": "Küresel ısınmanın kışları daha sert yapabileceğini daha önce duymuş muydunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/mm0eR80ZFsE",
     "long_video": "mm0eR80ZFsE",
     "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261219-1419_dunya-isinirken-turkiye-nasil-donacak-okyanus-alar#short2",
+    "title": "Okyanusun Ortasındaki Soğuk Lekenin Büyük Sırrı",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "OZN2zRmGDSI",
+    "publish_at": "2026-12-21T21:00:00+03:00",
+    "comment": "Sizce bu kritik okyanus akıntısı durursa iklimi geri döndürmek mümkün mü?\n\nHikâyenin tamamı burada 👉 https://youtu.be/mm0eR80ZFsE",
+    "long_video": "mm0eR80ZFsE",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261220-0831_dunyayi-felakete-surukleyen-tek-bir-yazilim-hatasi",
+    "title": "Dünyayı Felakete Sürükleyen Tek Bir YAZILIM Hatası",
+    "status": "yüklendi",
+    "video_id": "fpyygLeOk14",
+    "publish_at": "2026-12-21T19:00:00+03:00",
+    "comment": "Sizce gelecekte yapay zekanın yazdığı bir kod yüzünden tarihin en büyük sistem çöküşünü yaşayabilir miyiz? Yorumlarda tartışalım! 👇",
+    "playlist": "Uzayın ve Bilimin Gizemleri",
+    "playlist_done": true,
     "comment_done": true
   }
 ]
