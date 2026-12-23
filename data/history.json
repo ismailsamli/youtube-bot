@@ -1914,17 +1914,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261221-0852_nuh-tufani-aslinda-gerceklesti-mi-jeolojik-kanitla#short1",
-    "title": "Karadeniz'in 100 Metre Altındaki Tufan İzi",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "Ymvq-04x3Tc",
-    "publish_at": "2026-12-23T12:00:00+03:00",
-    "comment": "Sizce Nuh Tufanı Karadeniz'de yaşanan bu taşkın olabilir mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/i99nvpyA71I",
-    "long_video": "i99nvpyA71I",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261221-0852_nuh-tufani-aslinda-gerceklesti-mi-jeolojik-kanitla#short2",
     "title": "Ege'yi Yutan Kıyamet: Kayıp Atlantis Gerçek mi?",
     "type": "short",
@@ -2009,5 +1998,26 @@
     "playlist": "Tarihin Karanlık Sırları",
     "playlist_done": true,
     "comment_done": true
+  },
+  {
+    "folder": "20261221-0852_nuh-tufani-aslinda-gerceklesti-mi-jeolojik-kanitla#short1",
+    "title": "Karadeniz'in 100 Metre Altındaki Tufan İzi",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "Ymvq-04x3Tc",
+    "publish_at": "2026-12-23T12:00:00+03:00",
+    "comment": "Sizce Nuh Tufanı Karadeniz'de yaşanan bu taşkın olabilir mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/i99nvpyA71I",
+    "long_video": "i99nvpyA71I",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261223-1620_antarktika-buzunun-altindaki-dunya-15-milyon-yilli",
+    "title": "Antarktika Buzunun Altındaki DÜNYA: 15 Milyon Yıllık Gizem",
+    "status": "yüklendi",
+    "video_id": "gPGVLo0t2L0",
+    "publish_at": "2026-12-24T19:00:00+03:00",
+    "comment": "Sizce buzun 4 kilometre altındaki bu izole göllerde henüz keşfetmediğimiz farklı canlı türleri olabilir mi? 👇",
+    "playlist": "Uzayın ve Bilimin Gizemleri"
   }
 ]
