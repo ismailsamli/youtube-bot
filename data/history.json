@@ -1903,17 +1903,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261220-0831_dunyayi-felakete-surukleyen-tek-bir-yazilim-hatasi#short2",
-    "title": "0.34 Saniyelik Hatanın Yol Açtığı Askeri Facia",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "Y-u8WGM8ZAM",
-    "publish_at": "2026-12-22T21:00:00+03:00",
-    "comment": "Milisaniyelik bir hatanın can alması sizce de ürkütücü değil mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/fpyygLeOk14",
-    "long_video": "fpyygLeOk14",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261219-1419_dunya-isinirken-turkiye-nasil-donacak-okyanus-alar",
     "title": "Dünya Isınırken Türkiye Nasıl DONACAK? Okyanus Alarmı",
     "status": "yüklendi",
@@ -1945,16 +1934,6 @@
     "comment": "Atlantis efsanesinin kökeni sizce Santorini patlaması mı?\n\nHikâyenin tamamı burada 👉 https://youtu.be/i99nvpyA71I",
     "long_video": "i99nvpyA71I",
     "hedef": "yaklaşık 50 sn"
-  },
-  {
-    "folder": "20261221-0852_nuh-tufani-aslinda-gerceklesti-mi-jeolojik-kanitla",
-    "title": "Nuh Tufanı ASLINDA Gerçekleşti mi? Jeolojik Kanıtlar",
-    "status": "yüklendi",
-    "video_id": "i99nvpyA71I",
-    "publish_at": "2026-12-22T19:00:00+03:00",
-    "comment": "Sence binlerce yıl önce dilden dile aktarılan diğer mitlerin altında da henüz keşfetmediğimiz başka jeolojik felaketler yatıyor olabilir mi? 👇",
-    "playlist": "Tarihin Karanlık Sırları",
-    "playlist_done": true
   },
   {
     "folder": "20261219-1419_dunya-isinirken-turkiye-nasil-donacak-okyanus-alar#short1",
@@ -2007,5 +1986,28 @@
     "folder": "20261222-1635_okyanusun-4000-metre-dibine-dusen-devler-nereye-ka",
     "title": "Okyanusun 4000 Metre Dibine Düşen Devler Nereye Kayboluyor?",
     "status": "üretiliyor"
+  },
+  {
+    "folder": "20261220-0831_dunyayi-felakete-surukleyen-tek-bir-yazilim-hatasi#short2",
+    "title": "0.34 Saniyelik Hatanın Yol Açtığı Askeri Facia",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "Y-u8WGM8ZAM",
+    "publish_at": "2026-12-22T21:00:00+03:00",
+    "comment": "Milisaniyelik bir hatanın can alması sizce de ürkütücü değil mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/fpyygLeOk14",
+    "long_video": "fpyygLeOk14",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261221-0852_nuh-tufani-aslinda-gerceklesti-mi-jeolojik-kanitla",
+    "title": "Nuh Tufanı ASLINDA Gerçekleşti mi? Jeolojik Kanıtlar",
+    "status": "yüklendi",
+    "video_id": "i99nvpyA71I",
+    "publish_at": "2026-12-22T19:00:00+03:00",
+    "comment": "Sence binlerce yıl önce dilden dile aktarılan diğer mitlerin altında da henüz keşfetmediğimiz başka jeolojik felaketler yatıyor olabilir mi? 👇",
+    "playlist": "Tarihin Karanlık Sırları",
+    "playlist_done": true,
+    "comment_done": true
   }
 ]
