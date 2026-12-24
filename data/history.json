@@ -1914,17 +1914,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261221-0852_nuh-tufani-aslinda-gerceklesti-mi-jeolojik-kanitla#short2",
-    "title": "Ege'yi Yutan Kıyamet: Kayıp Atlantis Gerçek mi?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "FqCil2S9FUU",
-    "publish_at": "2026-12-23T21:00:00+03:00",
-    "comment": "Atlantis efsanesinin kökeni sizce Santorini patlaması mı?\n\nHikâyenin tamamı burada 👉 https://youtu.be/i99nvpyA71I",
-    "long_video": "i99nvpyA71I",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261219-1419_dunya-isinirken-turkiye-nasil-donacak-okyanus-alar#short1",
     "title": "Türkiye Küresel Isınmanın Ortasında Nasıl Donabilir?",
     "type": "short",
@@ -2018,6 +2007,51 @@
     "video_id": "gPGVLo0t2L0",
     "publish_at": "2026-12-24T19:00:00+03:00",
     "comment": "Sizce buzun 4 kilometre altındaki bu izole göllerde henüz keşfetmediğimiz farklı canlı türleri olabilir mi? 👇",
-    "playlist": "Uzayın ve Bilimin Gizemleri"
+    "playlist": "Uzayın ve Bilimin Gizemleri",
+    "playlist_done": true
+  },
+  {
+    "folder": "20261221-0852_nuh-tufani-aslinda-gerceklesti-mi-jeolojik-kanitla#short2",
+    "title": "Ege'yi Yutan Kıyamet: Kayıp Atlantis Gerçek mi?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "FqCil2S9FUU",
+    "publish_at": "2026-12-23T21:00:00+03:00",
+    "comment": "Atlantis efsanesinin kökeni sizce Santorini patlaması mı?\n\nHikâyenin tamamı burada 👉 https://youtu.be/i99nvpyA71I",
+    "long_video": "i99nvpyA71I",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261224-0845_newton-i-bile-batiran-cilginlik-south-sea-balonu#short1",
+    "title": "Isaac Newton Borsada Nasıl Battı?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "WtDOdiZix2w",
+    "publish_at": "2026-12-26T12:00:00+03:00",
+    "comment": "Sizce en zeki insanlar bile piyasa çılgınlığına neden yenik düşer?\n\nHikâyenin tamamı burada 👉 https://youtu.be/OxATYwHluLQ",
+    "long_video": "OxATYwHluLQ",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261224-0845_newton-i-bile-batiran-cilginlik-south-sea-balonu#short2",
+    "title": "Tarihin En Tuhaf Sahte Şirket Çılgınlığı",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "M90uQjhwdj4",
+    "publish_at": "2026-12-26T21:00:00+03:00",
+    "comment": "Ne iş yaptığını bilmediğiniz bir şirkete para yatırır mıydınız?\n\nHikâyenin tamamı burada 👉 https://youtu.be/OxATYwHluLQ",
+    "long_video": "OxATYwHluLQ",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20261224-0845_newton-i-bile-batiran-cilginlik-south-sea-balonu",
+    "title": "Newton’ı Bile BATIRAN Çılgınlık: South Sea Balonu",
+    "status": "yüklendi",
+    "video_id": "OxATYwHluLQ",
+    "publish_at": "2026-12-25T19:00:00+03:00",
+    "comment": "Sizce Newton gibi bir deha bile bu tuzağa düştüyse, modern dünyada bizler benzer çılgınlıklardan gerçekten korunabilir miyiz? 👇",
+    "playlist": "Vurgun Dosyaları",
+    "playlist_done": true
   }
 ]
