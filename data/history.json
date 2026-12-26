@@ -2013,17 +2013,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261224-0845_newton-i-bile-batiran-cilginlik-south-sea-balonu#short1",
-    "title": "Isaac Newton Borsada Nasıl Battı?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "WtDOdiZix2w",
-    "publish_at": "2026-12-26T12:00:00+03:00",
-    "comment": "Sizce en zeki insanlar bile piyasa çılgınlığına neden yenik düşer?\n\nHikâyenin tamamı burada 👉 https://youtu.be/OxATYwHluLQ",
-    "long_video": "OxATYwHluLQ",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261224-0845_newton-i-bile-batiran-cilginlik-south-sea-balonu#short2",
     "title": "Tarihin En Tuhaf Sahte Şirket Çılgınlığı",
     "type": "short",
@@ -2087,5 +2076,26 @@
     "playlist": "Vurgun Dosyaları",
     "playlist_done": true,
     "comment_done": true
+  },
+  {
+    "folder": "20261224-0845_newton-i-bile-batiran-cilginlik-south-sea-balonu#short1",
+    "title": "Isaac Newton Borsada Nasıl Battı?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "WtDOdiZix2w",
+    "publish_at": "2026-12-26T12:00:00+03:00",
+    "comment": "Sizce en zeki insanlar bile piyasa çılgınlığına neden yenik düşer?\n\nHikâyenin tamamı burada 👉 https://youtu.be/OxATYwHluLQ",
+    "long_video": "OxATYwHluLQ",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261226-1519_nukleer-patlamanin-ilk-aninda-maddeye-ne-olur",
+    "title": "Nükleer Patlamanın İLK Anında Maddeye Ne Olur?",
+    "status": "yüklendi",
+    "video_id": "Vcl69RlawPc",
+    "publish_at": "2026-12-27T19:00:00+03:00",
+    "comment": "Maddenin sıvılaşmaya bile fırsat bulamadan doğrudan buharlaşması sence de fiziğin en korkutucu sınırı değil mi? Yorumlarda buluşalım. 👇",
+    "playlist": "Uzayın ve Bilimin Gizemleri"
   }
 ]
