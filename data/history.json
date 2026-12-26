@@ -2035,16 +2035,6 @@
     "hedef": "yaklaşık 50 sn"
   },
   {
-    "folder": "20261224-0845_newton-i-bile-batiran-cilginlik-south-sea-balonu",
-    "title": "Newton’ı Bile BATIRAN Çılgınlık: South Sea Balonu",
-    "status": "yüklendi",
-    "video_id": "OxATYwHluLQ",
-    "publish_at": "2026-12-25T19:00:00+03:00",
-    "comment": "Sizce Newton gibi bir deha bile bu tuzağa düştüyse, modern dünyada bizler benzer çılgınlıklardan gerçekten korunabilir miyiz? 👇",
-    "playlist": "Vurgun Dosyaları",
-    "playlist_done": true
-  },
-  {
     "folder": "20261223-1620_antarktika-buzunun-altindaki-dunya-15-milyon-yilli",
     "title": "Antarktika Buzunun Altındaki DÜNYA: 15 Milyon Yıllık Gizem",
     "status": "yüklendi",
@@ -2086,5 +2076,16 @@
     "comment": "Marmara Denizi gibi kapalı bir iç denizde dev tsunamilerin oluşabildiğini daha önce duymuş muydunuz? 👇",
     "playlist": "Doğanın Gücü: Afetler ve Canlılar",
     "playlist_done": true
+  },
+  {
+    "folder": "20261224-0845_newton-i-bile-batiran-cilginlik-south-sea-balonu",
+    "title": "Newton’ı Bile BATIRAN Çılgınlık: South Sea Balonu",
+    "status": "yüklendi",
+    "video_id": "OxATYwHluLQ",
+    "publish_at": "2026-12-25T19:00:00+03:00",
+    "comment": "Sizce Newton gibi bir deha bile bu tuzağa düştüyse, modern dünyada bizler benzer çılgınlıklardan gerçekten korunabilir miyiz? 👇",
+    "playlist": "Vurgun Dosyaları",
+    "playlist_done": true,
+    "comment_done": true
   }
 ]
