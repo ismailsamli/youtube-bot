@@ -1,0 +1,103 @@
+BAŞLIK: Bilgisayarların ASLA Çözemeyeceği O Problem
+KAPAK: ASLA ÇÖZÜLEMEZ
+
+Bin dokuz yüz doksan altı yılında devasa Ariane beş roketi gökyüzüne doğru hızla yükseliyor.
+
+Ancak kalkıştan yalnızca otuz yedi saniye sonra dev roket gökyüzünde aniden alev topuna dönüyor.
+
+Tarihin en pahalı felaketlerinden birinin arkasında, en gelişmiş makinelerin bile göremediği gizli bir kod yatıyordu.
+
+Bilgisayarların asla çözemeyeceği bu evrensel sınırın hikâyesi, ekranın aniden donduğu o tanıdık anla başladı.
+
+Bilgisayarınızın ekranı aniden donduğunda ve o dönen imleç belirdiğinde, aslında arkasında milyarlarca transistörün saniyeler içinde çaresiz kaldığı devasa bir hesaplama krizine tanık olursunuz.
+
+Modern süper bilgisayarlar saniyede katrilyonlarca işlem yapabilme kapasitesine sahipken, basit bir yazılım döngüsü nasıl olur da dünyanın en gelişmiş donanımlarını tamamen hareketsiz ve çaresiz bırakabilir?
+
+Çoğu kullanıcı bilgisayarın o an arızalandığını düşünür ancak işletim sisteminiz ekranda yanıt vermiyor uyarısını gösterdiğinde, aslında arka planda ne olup bittiğini kendisi de tam olarak bilemez.
+
+Çünkü bir işletim sistemi, çalışan bir programın sonsuz bir çıkmaza mı girdiğini yoksa sadece zor bir hesaplamayla mı uğraştığını prensipte hiçbir zaman kesin olarak ayırt edemez.
+
+Sistem sadece önceden belirlenmiş bir süre boyunca bekler, içeriden hiçbir sinyal alamayınca pes eder ve programı zorla kapatmanız için o tanıdık uyarı penceresini önünüze getirir.
+
+Bu durum basit bir mühendislik kusuru değildir; dahi matematikçi Alan Turing, ortada tek bir modern dijital bilgisayar dahi yokken 1936 yılında bu evrensel sınırı matematiksel olarak kanıtlamıştı.
+
+Turing, hiçbir makinenin bir programın sonsuza dek çalışıp çalışmayacağını önceden kestiremeyeceğini göstererek, hesaplama teknolojisinin evrensel sınırlarını daha ilk modern bilgisayar üretilmeden önce kesin bir dille çizmişti.
+
+Aslında genç matematikçinin asıl amacı fiziksel bir cihaz icat etmek değildi; o dönem tüm matematik dünyasını sarsan Alman matematikçi David Hilbert'in ortaya attığı meşhur karar problemini çözmeye çalışıyordu.
+
+Hilbert, her matematiksel ifadenin doğruluğunu veya yanlışlığını adım adım kontrol edebilecek kusursuz, mekanik bir kural dizisinin var olup olamayacağını soruyor, matematiğin tamamen kesin ve öngörülebilir olmasını umuyordu.
+
+Turing bu soyut soruya yanıt verebilmek için zihninde son derece sade bir mekanizma tasarladı; bu düzenek, karelere bölünmüş sonsuz uzunlukta bir kağıt şerit ile üzerindeki sembolleri okuyup değiştiren bir kafadan ibaretti.
+
+Okuma yazma kafası, belirlenen çok basit talimatlara uyarak sağa veya sola hareket ediyor, şerit üzerindeki sembolleri siliyor ya da yeni işaretler yazarak bir problemi adım adım çözüme kavuşturuyordu.
+
+Kağıt üzerindeki bu kuramsal düzenek, günümüzde ceplerimizde taşıdığımız akıllı telefonlardan devasa veri merkezlerini yöneten en güçlü süper bilgisayarlara kadar var olan tüm dijital mimarinin mantıksal temelini attı.
+
+Turing, doğru talimatlar verildiği sürece tek bir mekanizmanın başka herhangi bir makinenin yapabileceği her hesaplamayı taklit edebileceğini ispatladı ve böylece modern yazılım ile evrensel hesaplama kavramını aynı anda doğurdu.
+
+Fakat Turing, Hilbert'in hayalinin imkansız olduğunu kanıtlamak üzereydi; çünkü bu kağıt makine, her programın bir sonuca ulaşıp duracağını önceden hesaplayabilen evrensel bir yöntemin asla var olamayacağını gösterecekti.
+
+Alan Turing, bu büyük açmazı tanımlamak için tarihe Durma Problemi olarak geçecek ünlü düşünce deneyini kurdu; amaç, herhangi bir yazılımın sonsuza dek dönüp dönmeyeceğini önceden kesinlikle anlamaktı.
+
+Hayal edin, elinizde tüm kodları ve girdileri kusursuz inceleyen evrensel bir denetleyici program var; bu mucizevi algoritma, incelenen yazılımın bir gün duracağını ya da kilitleneceğini hatasız söylüyor.
+
+Fakat Turing tam burada dâhiyane bir tuzak kurdu ve bu denetleyiciyi altüst edecek özel bir ters program tasarladı; bu yeni yazılım, denetleyicinin kararına tamamen zıt davranıyordu.
+
+Kural son derece basitti; eğer ana denetleyici bu test programının duracağını öngörürse, program hemen sonsuz döngüye giriyor, denetleyici döngüye gireceğini söylerse de anında çalışmasını bitirip duruyordu.
+
+Şimdi en kritik hamleye geldik; bu tuhaf ters yazılıma kendi kaynak kodunu girdi olarak verirseniz, evrensel olduğu iddia edilen denetleyici mantıksal bir imkansızlığın tam ortasında sıkışıp kalır.
+
+Denetleyici ne derse desin kendi sözünü çiğnemek zorundadır; duracak dese sonsuza dek çalışır, döngü dese hemen durur, böylece kusursuz bir matematiksel çelişki doğarak denetleyiciyi kendi içine çökerterek yok eder.
+
+Böylece Turing, hiçbir algoritmanın her yazılımı önceden hatasız öngöremeyeceğini kesinlikle kanıtladı. Bilimin sınırlarını keşfetmeyi seviyorsanız, her yeni araştırmayı anında izlemek için kanala abone olun. Peki en yeni kuantum devrimi bu aşılmaz sınırı yıkabilir mi?
+
+Bugün kuantum işlemcilerin olağanüstü gücü konuşulurken, pek çok kişi bu yeni makinelerin tüm imkansız sınırları tamamen kaldıracağını düşünüyor, ancak fizik kanunları matematiksel mantığı asla çiğneyemiyor.
+
+Kuantum bilgisayarlar, atom altı parçacıkların süperpozisyon özelliğini kullanarak belirli hesaplamaları klasik makinelerden katbekat hızlı bitirir; fakat hızın devasa artışı, çözülemez bir problemi çözülebilir kılmaya yetmez.
+
+Çünkü bir algoritmanın durup durmayacağı sorusu donanım hızıyla değil, mantıksal yapı ile ilgilidir; evrendeki tüm kuantum işlemciler bir araya gelse bile Turing sınırını asla aşamaz.
+
+Peki ya akıl almaz hızla gelişen devasa yapay zeka modelleri? Yapay zeka sistemleri yalnızca eldeki verilerden istatistiksel olasılıklar üretir, asla kusursuz bir matematiksel kesinlik veya mutlak ispat sunamaz.
+
+Bir yapay zeka, önündeki kodun kilitlenip kilitlenmeyeceğini yüksek oranla tahmin etse bile, tek bir gizli açık tüm sistemi sessizce çökertebilir ve yüzde yüz doğruluk garantisi asla verilemez.
+
+Üstelik matematikçi Henry Gordon Rice tarafından kanıtlanan meşhur Rice Teoremi, bir yazılımın çalışma anındaki önemsiz olmayan herhangi bir davranışsal özelliğini genel bir algoritmayla bilmenin imkansız olduğunu gösterir.
+
+Teorideki bu kesin sınırlar sadece soyut bir düşünce deneyi olarak kalmıyor; peki her satır kodun hayati önem taşıdığı uçaklarda ve tıp cihazlarında bu durum nelere yol açıyor?
+
+Teorik sınırın pratik dünyaya etkisi oldukça sarsıcıdır. Havacılık ve tıp gibi kritik alanlarda yazılımların kilitlenmeyeceğini denetleyen kusursuz genel sistemler bulunmadığından, mühendisler güvenliği sağlamak için aşırı katı yöntemlere sığınırlar.
+
+Örneğin kritik uçuş kontrol yazılımlarında sonsuz döngü riskini önlemek için döngülerin sabit sayıda dönmesi zorunlu tutulur; böylece kodun asla sonsuza dek kilitlenip uçağı kontrolsüz bırakmayacağı garanti altına alınmak istenir.
+
+Fakat teorideki boşluklar pratik ihmallerle birleştiğinde facia kaçınılmaz olur. Bin dokuz yüz doksan altı yılında fırlatılan Ariane beş roketi, bilgisayar tarihindeki en pahalı yazılım felaketlerinden birine sahne oldu.
+
+Devasa roket, altmış dört bitlik bir sayının on altı bitlik alana sığdırılamaması kaynaklı kod hatası yüzünden kalkıştan sadece otuz yedi saniyede infilak ederek paramparça oldu.
+
+Yazılımcılar bu tür yıkımları engellemek amacıyla kodları derlenmeden önce tarayan statik kod analiz araçlarına güvenirler; ancak durma problemi tam da bu tarama yazılımlarının merkezine kırılmaz bir set çeker.
+
+Statik kod analiz araçları olası hataları ararken durma problemi nedeniyle asla kusursuz sonuç veremez, matematiksel zorunluluk gereği ya sayısız yanlış alarm üretir ya da ölümcül bazı hataları tamamen kaçırır.
+
+Kusursuz güvenliğin algoritmik olarak imkansız oluşu, teknolojinin sınırlarını yeniden düşünmemizi sağlıyor; peki makinelerin kesinlikle aşamayacağı bu nihai sınır zihnimiz ve evren için ne anlama geliyor?
+
+Yirminci yüzyılın başlarında matematikçi Kurt Gödel, eksiklik teoremleriyle matematikte her doğru bilginin kanıtlanamayacağını göstererek mantığın sınırlarını çizmiş, bilimin kusursuz kesinlik arayışına en büyük darbeyi vurmuştu.
+
+Alan Turing ise Gödel'in bu kuramsal uyarısını doğrudan hesaplama evrenine taşıdı; bazı matematiksel soruların bir algoritma tarafından cevaplanmasının, evrenin temel kuralları gereği tamamen imkansız olduğunu kesin biçimde ispatladı.
+
+Bu durum, evrende net şekilde tanımlanabilen ancak hiçbir bilgisayarın asla çözemeyeceği sonsuz sayıda problem bulunduğu anlamına gelir; sorun teknolojinin yetersizliği değil, mantığın değişmez sınırlarıdır.
+
+Gelişen modeller ne kadar etkileyici olursa olsun, evrensel makinelerin sınırlarını anlamak, yapay zekanın her sorunu çözebilecek mucizevi bir güce dönüşeceği yanılgısına karşı bilimin sunduğu en sağlam cevaptır.
+
+En devasa kuantum sistemleri ya da en gelişmiş algoritmalar bile, nihayetinde birer Turing makinesidir; yani hiçbir kod, mantığın kendi içine çöktüğü bu paradox noktalarından sağ çıkamaz.
+
+Turing'in mirası, makinelerin yapabileceklerinden ziyade insanın kavrayış ufkunu gösteriyor; çünkü bir sınırın varlığını keşfetmek bile, insan zihninin salt algoritmik bir mekanizmadan fazlası olabileceğini hissettiriyor.
+
+Peki sizce bir gün insan beyninin ürettiği düşüncelerin de tıpkı bu programlar gibi matematiksel bir sınırla kilitlendiğini mi göreceğiz, yoksa insan zihni algoritmalardan bağımsız mı?
+
+AÇIKLAMA:
+En güçlü kuantum bilgisayarlar veya en gelişmiş yapay zekalar bile bazı matematiksel sorular karşısında tamamen çaresizdir. Alan Turing'in 1936'da kanıtladığı 'Durma Problemi', makinelerin sınırlarını sonsuza dek çizdi.
+
+Akıllı telefonunuzun donup kalmasından otonom araç yazılımlarının güvenliğine kadar, algoritmaların kendi sınırlarına çarptığı o kırılma anını inceliyoruz. Bir bilgisayar, kendi kodunun sonsuz döngüye girip girmeyeceğini önceden tahmin edebilir mi?
+
+Mantığın bittiği ve makinelerin sustuğu evrensel sınırları gelin birlikte keşfedelim.
+
+#bilgisayar #alanturing #yapayzeka #matematik

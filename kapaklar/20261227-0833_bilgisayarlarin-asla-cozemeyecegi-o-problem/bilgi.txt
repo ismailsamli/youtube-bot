@@ -1,0 +1,4 @@
+Bilgisayarların ASLA Çözemeyeceği O Problem
+A: ASLA ÇÖZÜLEMEZ
+B: SONSUZ DÖNGÜ
+C: KODUN SINIRI
