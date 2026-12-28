@@ -2024,28 +2024,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261225-0839_acik-denizde-fark-edilmeyen-dalga-kiyida-nasil-dev#short1",
-    "title": "Denizin Aniden Çekilmesi Neden Ölümcül Bir Tuzaktır?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "bOWSt0qaPhc",
-    "publish_at": "2026-12-27T12:00:00+03:00",
-    "comment": "Deniz aniden çekilse sahilde bekler miydiniz, yoksa kaçar mıydınız?\n\nHikâyenin tamamı burada 👉 https://youtu.be/k1jbaCKlVGI",
-    "long_video": "k1jbaCKlVGI",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
-    "folder": "20261225-0839_acik-denizde-fark-edilmeyen-dalga-kiyida-nasil-dev#short2",
-    "title": "Uçak Hızındaki Tsunami Neden Açık Denizde Fark Edilmez?",
-    "type": "short",
-    "status": "yüklendi",
-    "video_id": "Q7OyI1yTgdw",
-    "publish_at": "2026-12-27T21:00:00+03:00",
-    "comment": "Açık denizde bir metrelik dalganın kıyıda devleştiğini biliyor muydunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/k1jbaCKlVGI",
-    "long_video": "k1jbaCKlVGI",
-    "hedef": "yaklaşık 50 sn"
-  },
-  {
     "folder": "20261224-0845_newton-i-bile-batiran-cilginlik-south-sea-balonu",
     "title": "Newton’ı Bile BATIRAN Çılgınlık: South Sea Balonu",
     "status": "yüklendi",
@@ -2067,16 +2045,6 @@
     "long_video": "OxATYwHluLQ",
     "hedef": "yaklaşık 50 sn",
     "comment_done": true
-  },
-  {
-    "folder": "20261226-1519_nukleer-patlamanin-ilk-aninda-maddeye-ne-olur",
-    "title": "Nükleer Patlamanın İLK Anında Maddeye Ne Olur?",
-    "status": "yüklendi",
-    "video_id": "Vcl69RlawPc",
-    "publish_at": "2026-12-27T19:00:00+03:00",
-    "comment": "Maddenin sıvılaşmaya bile fırsat bulamadan doğrudan buharlaşması sence de fiziğin en korkutucu sınırı değil mi? Yorumlarda buluşalım. 👇",
-    "playlist": "Uzayın ve Bilimin Gizemleri",
-    "playlist_done": true
   },
   {
     "folder": "20261224-0845_newton-i-bile-batiran-cilginlik-south-sea-balonu#short2",
@@ -2108,6 +2076,51 @@
     "video_id": "NnRUjFiINgo",
     "publish_at": "2026-12-28T19:00:00+03:00",
     "comment": "Sizce gelecekte yapay zeka bu matematiksel sınırı aşmanın bir yolunu bulabilir mi, yoksa evrenin kuralları kesin mi? 👇",
+    "playlist": "Uzayın ve Bilimin Gizemleri",
+    "playlist_done": true
+  },
+  {
+    "folder": "20261225-0839_acik-denizde-fark-edilmeyen-dalga-kiyida-nasil-dev#short1",
+    "title": "Denizin Aniden Çekilmesi Neden Ölümcül Bir Tuzaktır?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "bOWSt0qaPhc",
+    "publish_at": "2026-12-27T12:00:00+03:00",
+    "comment": "Deniz aniden çekilse sahilde bekler miydiniz, yoksa kaçar mıydınız?\n\nHikâyenin tamamı burada 👉 https://youtu.be/k1jbaCKlVGI",
+    "long_video": "k1jbaCKlVGI",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261225-0839_acik-denizde-fark-edilmeyen-dalga-kiyida-nasil-dev#short2",
+    "title": "Uçak Hızındaki Tsunami Neden Açık Denizde Fark Edilmez?",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "Q7OyI1yTgdw",
+    "publish_at": "2026-12-27T21:00:00+03:00",
+    "comment": "Açık denizde bir metrelik dalganın kıyıda devleştiğini biliyor muydunuz?\n\nHikâyenin tamamı burada 👉 https://youtu.be/k1jbaCKlVGI",
+    "long_video": "k1jbaCKlVGI",
+    "hedef": "yaklaşık 50 sn",
+    "comment_done": true
+  },
+  {
+    "folder": "20261226-1519_nukleer-patlamanin-ilk-aninda-maddeye-ne-olur",
+    "title": "Nükleer Patlamanın İLK Anında Maddeye Ne Olur?",
+    "status": "yüklendi",
+    "video_id": "Vcl69RlawPc",
+    "publish_at": "2026-12-27T19:00:00+03:00",
+    "comment": "Maddenin sıvılaşmaya bile fırsat bulamadan doğrudan buharlaşması sence de fiziğin en korkutucu sınırı değil mi? Yorumlarda buluşalım. 👇",
+    "playlist": "Uzayın ve Bilimin Gizemleri",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20261228-0841_milyar-dolarlik-markalar-aslinda-buyuk-birer-kazay",
+    "title": "Milyar Dolarlık Markalar Aslında BÜYÜK Birer Kazaydı",
+    "status": "yüklendi",
+    "video_id": "2FZmc5LY9QY",
+    "publish_at": "2026-12-29T19:00:00+03:00",
+    "comment": "Sence bu kazalardan hangisi günlük hayatımızı en çok değiştirdi? Yorumlarda buluşalım! 👇",
     "playlist": "Uzayın ve Bilimin Gizemleri"
   }
 ]
