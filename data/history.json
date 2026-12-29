@@ -2070,16 +2070,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261227-0833_bilgisayarlarin-asla-cozemeyecegi-o-problem",
-    "title": "Bilgisayarların ASLA Çözemeyeceği O Problem",
-    "status": "yüklendi",
-    "video_id": "NnRUjFiINgo",
-    "publish_at": "2026-12-28T19:00:00+03:00",
-    "comment": "Sizce gelecekte yapay zeka bu matematiksel sınırı aşmanın bir yolunu bulabilir mi, yoksa evrenin kuralları kesin mi? 👇",
-    "playlist": "Uzayın ve Bilimin Gizemleri",
-    "playlist_done": true
-  },
-  {
     "folder": "20261225-0839_acik-denizde-fark-edilmeyen-dalga-kiyida-nasil-dev#short1",
     "title": "Denizin Aniden Çekilmesi Neden Ölümcül Bir Tuzaktır?",
     "type": "short",
@@ -2121,6 +2111,27 @@
     "video_id": "2FZmc5LY9QY",
     "publish_at": "2026-12-29T19:00:00+03:00",
     "comment": "Sence bu kazalardan hangisi günlük hayatımızı en çok değiştirdi? Yorumlarda buluşalım! 👇",
-    "playlist": "Uzayın ve Bilimin Gizemleri"
+    "playlist": "Uzayın ve Bilimin Gizemleri",
+    "playlist_done": true
+  },
+  {
+    "folder": "20261227-0833_bilgisayarlarin-asla-cozemeyecegi-o-problem",
+    "title": "Bilgisayarların ASLA Çözemeyeceği O Problem",
+    "status": "yüklendi",
+    "video_id": "NnRUjFiINgo",
+    "publish_at": "2026-12-28T19:00:00+03:00",
+    "comment": "Sizce gelecekte yapay zeka bu matematiksel sınırı aşmanın bir yolunu bulabilir mi, yoksa evrenin kuralları kesin mi? 👇",
+    "playlist": "Uzayın ve Bilimin Gizemleri",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20261229-0836_sivrisinek-isirigi-aslinda-6-farkli-ignedir",
+    "title": "Sivrisinek Isırığı Aslında 6 Farklı İĞNEDİR",
+    "status": "yüklendi",
+    "video_id": "s4rl8AT35dQ",
+    "publish_at": "2026-12-30T19:00:00+03:00",
+    "comment": "Bu yaz Asya kaplan sivrisineğinin o sert, günlerce geçmeyen şişlikleriyle karşılaştınız mı? 👇",
+    "playlist": "İnsan Vücudu ve Beynin Tuhaflıkları"
   }
 ]
