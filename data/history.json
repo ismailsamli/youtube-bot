@@ -2105,16 +2105,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261228-0841_milyar-dolarlik-markalar-aslinda-buyuk-birer-kazay",
-    "title": "Milyar Dolarlık Markalar Aslında BÜYÜK Birer Kazaydı",
-    "status": "yüklendi",
-    "video_id": "2FZmc5LY9QY",
-    "publish_at": "2026-12-29T19:00:00+03:00",
-    "comment": "Sence bu kazalardan hangisi günlük hayatımızı en çok değiştirdi? Yorumlarda buluşalım! 👇",
-    "playlist": "Uzayın ve Bilimin Gizemleri",
-    "playlist_done": true
-  },
-  {
     "folder": "20261227-0833_bilgisayarlarin-asla-cozemeyecegi-o-problem",
     "title": "Bilgisayarların ASLA Çözemeyeceği O Problem",
     "status": "yüklendi",
@@ -2132,6 +2122,27 @@
     "video_id": "s4rl8AT35dQ",
     "publish_at": "2026-12-30T19:00:00+03:00",
     "comment": "Bu yaz Asya kaplan sivrisineğinin o sert, günlerce geçmeyen şişlikleriyle karşılaştınız mı? 👇",
-    "playlist": "İnsan Vücudu ve Beynin Tuhaflıkları"
+    "playlist": "İnsan Vücudu ve Beynin Tuhaflıkları",
+    "playlist_done": true
+  },
+  {
+    "folder": "20261228-0841_milyar-dolarlik-markalar-aslinda-buyuk-birer-kazay",
+    "title": "Milyar Dolarlık Markalar Aslında BÜYÜK Birer Kazaydı",
+    "status": "yüklendi",
+    "video_id": "2FZmc5LY9QY",
+    "publish_at": "2026-12-29T19:00:00+03:00",
+    "comment": "Sence bu kazalardan hangisi günlük hayatımızı en çok değiştirdi? Yorumlarda buluşalım! 👇",
+    "playlist": "Uzayın ve Bilimin Gizemleri",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20261230-0827_yer-alti-madenleri-nasil-bir-anda-sulara-gomuluyor",
+    "title": "Yer Altı Madenleri Nasıl Bir Anda SULARA Gömülüyor?",
+    "status": "yüklendi",
+    "video_id": "xNlc7YHFuTg",
+    "publish_at": "2026-12-31T19:00:00+03:00",
+    "comment": "Sizce madenlerde su tehlikesine karşı en etkili önlem jeolojik sondajlar mı yoksa güçlü tahliye pompaları mı? 👇",
+    "playlist": "Doğanın Gücü: Afetler ve Canlılar"
   }
 ]
