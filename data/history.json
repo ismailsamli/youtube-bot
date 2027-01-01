@@ -2127,16 +2127,6 @@
     "comment_done": true
   },
   {
-    "folder": "20261230-0827_yer-alti-madenleri-nasil-bir-anda-sulara-gomuluyor",
-    "title": "Yer Altı Madenleri Nasıl Bir Anda SULARA Gömülüyor?",
-    "status": "yüklendi",
-    "video_id": "xNlc7YHFuTg",
-    "publish_at": "2026-12-31T19:00:00+03:00",
-    "comment": "Sizce madenlerde su tehlikesine karşı en etkili önlem jeolojik sondajlar mı yoksa güçlü tahliye pompaları mı? 👇",
-    "playlist": "Doğanın Gücü: Afetler ve Canlılar",
-    "playlist_done": true
-  },
-  {
     "folder": "20261229-0836_sivrisinek-isirigi-aslinda-6-farkli-ignedir",
     "title": "Sivrisinek Isırığı Aslında 6 Farklı İĞNEDİR",
     "status": "yüklendi",
@@ -2177,6 +2167,49 @@
     "publish_at": "2027-01-01T19:00:00+03:00",
     "comment": "Bir kalkınma fonunun parasıyla Hollywood filmi çekildiğini ilk duyduğunuzda ne hissetmiştiniz? 👇",
     "playlist": "Vurgun Dosyaları",
+    "playlist_done": true
+  },
+  {
+    "folder": "20261230-0827_yer-alti-madenleri-nasil-bir-anda-sulara-gomuluyor",
+    "title": "Yer Altı Madenleri Nasıl Bir Anda SULARA Gömülüyor?",
+    "status": "yüklendi",
+    "video_id": "xNlc7YHFuTg",
+    "publish_at": "2026-12-31T19:00:00+03:00",
+    "comment": "Sizce madenlerde su tehlikesine karşı en etkili önlem jeolojik sondajlar mı yoksa güçlü tahliye pompaları mı? 👇",
+    "playlist": "Doğanın Gücü: Afetler ve Canlılar",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20270101-0849_daglarin-tepesindeki-gizli-bomba-glof-felaketi#short1",
+    "title": "Zirvedeki Göl Yarılırsa Ne Olur? GLOF Felaketi",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "OOCEfpRBS7c",
+    "publish_at": "2027-01-03T12:00:00+03:00",
+    "comment": "Sizce dik vadilerdeki yerleşimler buzul sellerine karşı korunabilir mi?\n\nHikâyenin tamamı burada 👉 https://youtu.be/WEDskSCH1Eo",
+    "long_video": "WEDskSCH1Eo",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20270101-0849_daglarin-tepesindeki-gizli-bomba-glof-felaketi#short2",
+    "title": "Dağları Birbirine Yapıştıran Doğal Çimento Eriyor",
+    "type": "short",
+    "status": "yüklendi",
+    "video_id": "4gbCnw0Ekig",
+    "publish_at": "2027-01-03T21:00:00+03:00",
+    "comment": "Kaçkarlar'daki dik vadiler sizce benzer bir riske karşı ne kadar güvende?\n\nHikâyenin tamamı burada 👉 https://youtu.be/WEDskSCH1Eo",
+    "long_video": "WEDskSCH1Eo",
+    "hedef": "yaklaşık 50 sn"
+  },
+  {
+    "folder": "20270101-0849_daglarin-tepesindeki-gizli-bomba-glof-felaketi",
+    "title": "Dağların Tepesindeki Gizli Bomba: GLOF Felaketi",
+    "status": "yüklendi",
+    "video_id": "WEDskSCH1Eo",
+    "publish_at": "2027-01-02T19:00:00+03:00",
+    "comment": "Sizce dik vadilerde yaşayan insanlar bu tür ani dağ sellerine karşı yeterince hazırlıklı mı? Yorumlarda buluşalım. 👇",
+    "playlist": "Doğanın Gücü: Afetler ve Canlılar",
     "playlist_done": true
   }
 ]
