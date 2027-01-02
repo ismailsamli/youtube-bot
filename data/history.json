@@ -2160,16 +2160,6 @@
     "hedef": "yaklaşık 50 sn"
   },
   {
-    "folder": "20261231-0836_4-5-milyar-dolar-nasil-hollywood-a-akti-1mdb-skand",
-    "title": "4,5 MİLYAR Dolar Nasıl Hollywood'a Aktı? (1MDB Skandalı)",
-    "status": "yüklendi",
-    "video_id": "ByafZunvwg0",
-    "publish_at": "2027-01-01T19:00:00+03:00",
-    "comment": "Bir kalkınma fonunun parasıyla Hollywood filmi çekildiğini ilk duyduğunuzda ne hissetmiştiniz? 👇",
-    "playlist": "Vurgun Dosyaları",
-    "playlist_done": true
-  },
-  {
     "folder": "20261230-0827_yer-alti-madenleri-nasil-bir-anda-sulara-gomuluyor",
     "title": "Yer Altı Madenleri Nasıl Bir Anda SULARA Gömülüyor?",
     "status": "yüklendi",
@@ -2211,5 +2201,25 @@
     "comment": "Sizce dik vadilerde yaşayan insanlar bu tür ani dağ sellerine karşı yeterince hazırlıklı mı? Yorumlarda buluşalım. 👇",
     "playlist": "Doğanın Gücü: Afetler ve Canlılar",
     "playlist_done": true
+  },
+  {
+    "folder": "20261231-0836_4-5-milyar-dolar-nasil-hollywood-a-akti-1mdb-skand",
+    "title": "4,5 MİLYAR Dolar Nasıl Hollywood'a Aktı? (1MDB Skandalı)",
+    "status": "yüklendi",
+    "video_id": "ByafZunvwg0",
+    "publish_at": "2027-01-01T19:00:00+03:00",
+    "comment": "Bir kalkınma fonunun parasıyla Hollywood filmi çekildiğini ilk duyduğunuzda ne hissetmiştiniz? 👇",
+    "playlist": "Vurgun Dosyaları",
+    "playlist_done": true,
+    "comment_done": true
+  },
+  {
+    "folder": "20270102-0824_gunde-bir-kadeh-vucudunuzda-neyi-degistiriyor",
+    "title": "\"Günde Bir Kadeh\" Vücudunuzda Neyi DEĞİŞTİRİYOR?",
+    "status": "yüklendi",
+    "video_id": "rOImjcmz5Kw",
+    "publish_at": "2027-01-03T19:00:00+03:00",
+    "comment": "Sizce toplumdaki 'az miktarda tüketim faydalıdır' algısı gerçeği yansıtıyor mu, siz ne düşünüyorsunuz? 👇",
+    "playlist": "İnsan Vücudu ve Beynin Tuhaflıkları"
   }
 ]
